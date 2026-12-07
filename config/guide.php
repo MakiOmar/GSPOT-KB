@@ -116,7 +116,7 @@ return [
             'title' => 'إضافة مقال وتعديله واعتماده',
             'summary' => 'دورة المقال من المسودة حتى النشر ومعنى كل حقل.',
             'audience' => 'manager',
-            'updated' => '2026-12-06',
+            'updated' => '2026-12-07',
         ],
         'admin-structure' => [
             'group' => 'manager',

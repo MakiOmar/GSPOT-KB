@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Services\KbArticleCodeGenerator;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -41,6 +42,17 @@ class KbArticle extends Model
         'created_by',
         'updated_by',
     ];
+
+    protected static function booted(): void
+    {
+        static::creating(function (KbArticle $article): void {
+            if (filled($article->code) || blank($article->category_id)) {
+                return;
+            }
+
+            $article->code = app(KbArticleCodeGenerator::class)->nextForCategoryId((int) $article->category_id);
+        });
+    }
 
     protected function casts(): array
     {

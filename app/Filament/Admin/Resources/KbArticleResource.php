@@ -5,6 +5,7 @@ namespace App\Filament\Admin\Resources;
 use App\Filament\Admin\Resources\KbArticleResource\Pages;
 use App\Models\KbArticle;
 use App\Models\KbCategory;
+use App\Services\KbArticleCodeGenerator;
 use App\Services\KbArticleVersionService;
 use Filament\Actions\Action;
 use Filament\Actions\DeleteAction;
@@ -18,6 +19,7 @@ use Filament\Forms\Components\Toggle;
 use Filament\Notifications\Notification;
 use Filament\Resources\Resource;
 use Filament\Schemas\Components\Section;
+use Filament\Schemas\Components\Utilities\Set;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\IconColumn;
@@ -72,15 +74,29 @@ class KbArticleResource extends Resource
                 ->schema([
                     TextInput::make('code')
                         ->label('الكود')
-                        ->required()
-                        ->maxLength(50)
-                        ->unique(ignoreRecord: true),
+                        ->disabled()
+                        ->placeholder('يُولَّد عند اختيار التصنيف')
+                        ->maxLength(50),
                     Select::make('category_id')
                         ->label('التصنيف')
                         ->relationship('category', 'name')
                         ->searchable()
                         ->preload()
-                        ->required(),
+                        ->required()
+                        ->live()
+                        ->afterStateUpdated(function ($state, Set $set, ?KbArticle $record): void {
+                            if ($record?->exists) {
+                                return;
+                            }
+
+                            if (blank($state)) {
+                                $set('code', null);
+
+                                return;
+                            }
+
+                            $set('code', app(KbArticleCodeGenerator::class)->nextForCategoryId((int) $state));
+                        }),
                     TextInput::make('title')
                         ->label('العنوان')
                         ->required()

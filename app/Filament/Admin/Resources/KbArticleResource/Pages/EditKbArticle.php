@@ -22,6 +22,8 @@ class EditKbArticle extends EditRecord
 
     protected function mutateFormDataBeforeSave(array $data): array
     {
+        unset($data['code']);
+
         $data['updated_by'] = Auth::id();
 
         if (($data['status'] ?? null) === KbArticle::STATUS_PUBLISHED) {

@@ -2,9 +2,10 @@
 
 namespace App\Services;
 
-use App\Models\KbArticle;
 use App\Models\KbAiConversation;
 use App\Models\KbAiMessage;
+use App\Models\KbArticle;
+use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Http\Client\RequestException;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Auth;
@@ -203,6 +204,10 @@ class KbAiAssistantService
                 'status' => $e->response?->status(),
                 'body' => $e->response?->json(),
             ]);
+
+            throw new RuntimeException('فشل الاتصال بـ OpenAI. تحقق من المفتاح والشبكة.');
+        } catch (ConnectionException $e) {
+            Log::warning('KB OpenAI connection failed', ['message' => $e->getMessage()]);
 
             throw new RuntimeException('فشل الاتصال بـ OpenAI. تحقق من المفتاح والشبكة.');
         }

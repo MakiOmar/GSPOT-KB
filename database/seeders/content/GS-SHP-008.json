@@ -1,0 +1,24 @@
+{
+    "code": "GS-SHP-008",
+    "category_slug": "shipping-delivery",
+    "title": "رفض استلام الشحنة",
+    "title_en_search": "GS-SHP-008 رفض استلام الشحنة",
+    "description": "**سياسة Games Spot:**\n\n- في حالة رفض العميل استلام الشحنة بعد إرسالها، يتم خصم تكلفة الشحن من المقدم المدفوع.\n- يتم رد المبلغ المتبقي من المقدم للعميل.\n- تكلفة الشحن الحالية 300 جنيه.\n\n**مثال توضيحي:**\n\n| التفاصيل | المبلغ |\n|---|---:|\n| المقدم المدفوع | 5,000 جنيه |\n| تكلفة الشحن | 300 جنيه |\n| المبلغ المسترد للعميل | 4,700 جنيه |",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "في حالة إلغاء الأوردر بعد الشحن أو رفض الاستلام، بيتم خصم تكلفة الشحن فقط من المقدم، وبنرجع لحضرتك باقي المبلغ.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": "ملاحظة: السياسة تخص رفض الاستلام بسبب تغيير رأي العميل، وليس بسبب وجود عيب أو خطأ من الشركة.",
+    "normalized": true
+}

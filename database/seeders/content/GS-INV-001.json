@@ -1,0 +1,24 @@
+{
+    "code": "GS-INV-001",
+    "category_slug": "products-inventory",
+    "title": "حجز منتج غير متوفر",
+    "title_en_search": "GS-INV-001 حجز منتج غير متوفر",
+    "description": "حجز منتج غير متوفر",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "هنراجع الحالة مع الفريق المختص وهنرجعلك بالتحديث.",
+    "status": "draft",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "stub",
+    "internal_notes": null,
+    "normalized": true
+}

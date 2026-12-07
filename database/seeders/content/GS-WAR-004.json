@@ -1,0 +1,24 @@
+{
+    "code": "GS-WAR-004",
+    "category_slug": "warranty-replacement",
+    "title": "انتقال الضمان إلى المالك الجديد",
+    "title_en_search": "GS-WAR-004 انتقال الضمان إلى المالك الجديد نقل الضمان، مالك جديد، بيع الجهاز، ضمان مستعمل، Warranty Transfer",
+    "description": "**سياسة Games Spot:**\n\n- ضمان الجهاز قابل للانتقال إلى المالك الجديد عند بيعه.\n- يمكن للمالك الجديد الاستفادة من المدة المتبقية من الضمان.\n- لا يشترط أن يكون المستفيد من الضمان هو المشتري الأصلي.\n- لا يتم تجديد مدة الضمان بسبب تغيير مالك الجهاز.\n- تظل جميع شروط الضمان والاستبدال سارية.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "ضمان الجهاز عندنا قابل للنقل، يعني لو اشتريت جهاز من شخص كان شاريه من Games Spot، تقدر تستفيد بالمدة المتبقية من الضمان بشكل طبيعي.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

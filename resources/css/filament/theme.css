@@ -1,0 +1,59 @@
+@import '../../../vendor/filament/filament/resources/css/theme.css';
+@import '@fontsource-variable/cairo/index.css';
+
+@theme {
+    --font-sans: 'Cairo Variable', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@plugin "@tailwindcss/typography";
+
+@source '../../../app/Filament/**/*.php';
+@source '../../../resources/views/filament/**/*.blade.php';
+
+/* Article body rendered from markdown (view-article page) */
+.kb-prose {
+    line-height: 1.9;
+}
+
+.kb-prose table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.kb-prose th,
+.kb-prose td {
+    border: 1px solid rgb(0 0 0 / 0.08);
+    padding: 0.5rem 0.75rem;
+    text-align: start;
+}
+
+.kb-prose th {
+    background: rgb(0 0 0 / 0.04);
+    font-weight: 600;
+}
+
+.kb-prose tbody tr:nth-child(even) td {
+    background: rgb(0 0 0 / 0.02);
+}
+
+.dark .kb-prose th,
+.dark .kb-prose td {
+    border-color: rgb(255 255 255 / 0.1);
+}
+
+.dark .kb-prose th {
+    background: rgb(255 255 255 / 0.06);
+}
+
+.dark .kb-prose tbody tr:nth-child(even) td {
+    background: rgb(255 255 255 / 0.03);
+}
+
+.kb-prose ol,
+.kb-prose ul {
+    padding-inline-start: 1.5rem;
+}

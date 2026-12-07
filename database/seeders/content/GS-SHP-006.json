@@ -1,0 +1,24 @@
+{
+    "code": "GS-SHP-006",
+    "category_slug": "shipping-delivery",
+    "title": "دفع المبلغ المتبقي عند الاستلام",
+    "title_en_search": "GS-SHP-006 دفع المبلغ المتبقي عند الاستلام",
+    "description": "**السياسة المبدئية:**\n\n- يدفع العميل المقدم لتأكيد طلب الشحن.\n- يدفع باقي قيمة المنتج للمندوب عند الاستلام نقدًا (كاش).\n- الدفع عن طريق إنستاباي للمندوب غير مؤكد حاليًا.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "بعد دفع المقدم وتأكيد الأوردر، حضرتك تقدر تدفع باقي قيمة الجهاز كاش عند الاستلام.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": "ملاحظة للاعتماد النهائي: يتم التأكد من طرق الدفع المتاحة عند الاستلام مع شركة الشحن قبل اعتماد المقال بشكل نهائي.",
+    "normalized": true
+}

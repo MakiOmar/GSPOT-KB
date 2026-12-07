@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "digital-games-accounts",
+    "name": "الألعاب الرقمية والحسابات",
+    "icon": "gamepad-2",
+    "sort": 1
+  },
+  {
+    "slug": "orders-online",
+    "name": "الأوردرات والأونلاين",
+    "icon": "shopping-bag",
+    "sort": 2
+  },
+  {
+    "slug": "shipping-delivery",
+    "name": "الشحن والتوصيل",
+    "icon": "truck",
+    "sort": 3
+  },
+  {
+    "slug": "warranty-replacement",
+    "name": "الضمان والاستبدال",
+    "icon": "shield-check",
+    "sort": 4
+  },
+  {
+    "slug": "maintenance",
+    "name": "الصيانة والتنظيف",
+    "icon": "wrench",
+    "sort": 5
+  },
+  {
+    "slug": "products-inventory",
+    "name": "المنتجات والمخزون",
+    "icon": "package",
+    "sort": 6
+  },
+  {
+    "slug": "finance-payments",
+    "name": "المالية والمدفوعات",
+    "icon": "wallet",
+    "sort": 7
+  },
+  {
+    "slug": "complaints-escalation",
+    "name": "الشكاوى والتصعيد",
+    "icon": "message-circle",
+    "sort": 8
+  },
+  {
+    "slug": "branches-info",
+    "name": "الفروع والمعلومات",
+    "icon": "store",
+    "sort": 9
+  },
+  {
+    "slug": "customer-service-scripts",
+    "name": "ردود خدمة العملاء",
+    "icon": "headset",
+    "sort": 10
+  }
+]

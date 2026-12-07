@@ -1,0 +1,24 @@
+{
+    "code": "GS-FIN-003",
+    "category_slug": "finance-payments",
+    "title": "استرداد العربون والمقدم",
+    "title_en_search": "GS-FIN-003 استرداد العربون والمقدم",
+    "description": "**الإجراء التشغيلي المعتمد:**\n\n- يستقبل موظف الكول سنتر طلب استرداد العربون.\n- يتم تسجيل بيانات العميل ورقم الأوردر وقيمة المقدم.\n- يتم تصعيد الطلب إلى قائد الفريق (Team Leader).\n- يتولى قائد الفريق متابعة إجراءات الاسترداد مع قسم الحسابات.\n- يتم إبلاغ العميل بعد تنفيذ الاسترداد.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "أكيد يا فندم، هنسجل طلب استرداد المقدم ونرفعه للمسؤول المختص، وهنرجع لحضرتك بمجرد الانتهاء من الإجراءات.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

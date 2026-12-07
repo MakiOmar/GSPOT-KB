@@ -1,0 +1,24 @@
+{
+    "code": "GS-CS-004",
+    "category_slug": "digital-games-accounts",
+    "title": "تعويض العملاء عن سوء الخدمة",
+    "title_en_search": "GS-CS-004 تعويض العملاء عن سوء الخدمة تعويض، خصم، سوء الخدمة، خطأ موظف، موافقة الإدارة، Compensation",
+    "description": "**سياسة Games Spot:**\n\n- لا يحق لموظف الكول سنتر تقديم تعويض أو خصم للعميل دون موافقة الإدارة.\n- يتم رفع تفاصيل المشكلة إلى الإدارة لتقييم الحالة.\n- الإدارة هي المسؤولة عن تحديد نوع التعويض وقيمته حسب الحالة.\n- تتواصل الإدارة مع العميل مباشرة، أو تكلف الكول سنتر بإبلاغ العميل بالعرض المعتمد.\n- لا يجوز وعد العميل بأي تعويض قبل الحصول على موافقة الإدارة.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "بنعتذر لحضرتك عن المشكلة اللي حصلت، هنرفع تفاصيلها للإدارة، وهيتم التواصل مع حضرتك مرة تانية بالحل المناسب.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

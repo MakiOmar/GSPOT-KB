@@ -1,0 +1,8 @@
+[
+  {"term": "قفل", "aliases": ["اللعبة مقفولة", "game locked", "locked", "قفل اللعبة"]},
+  {"term": "primary", "aliases": ["برايمري", "primary", "أساسي"]},
+  {"term": "secondary", "aliases": ["سكوندري", "secondary", "ثانوي"]},
+  {"term": "إلغاء", "aliases": ["الغي الأوردر", "cancel order", "إلغاء الطلب"]},
+  {"term": "ضمان", "aliases": ["warranty", "استبدال"]},
+  {"term": "شحن", "aliases": ["بوليصة", "waybill", "تتبع", "tracking"]}
+]

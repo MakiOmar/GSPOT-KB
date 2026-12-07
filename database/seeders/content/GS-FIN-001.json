@@ -1,0 +1,24 @@
+{
+    "code": "GS-FIN-001",
+    "category_slug": "finance-payments",
+    "title": "تأخر تأكيد التحويلات المالية",
+    "title_en_search": "GS-FIN-001 تأخر تأكيد التحويلات المالية",
+    "description": "**الإجراء التشغيلي المعتمد:**\n\n- يراجع موظف الكول سنتر إيصال التحويل وبيانات العميل.\n- في حالة تأخر تأكيد وصول المبلغ، يتم الرجوع إلى قائد الفريق (Team Leader).\n- يتولى قائد الفريق التنسيق مع قسم الحسابات.\n- لا يتم تأكيد الدفع للعميل قبل اعتماد قسم الحسابات.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "شكرًا لحضرتك، استلمنا إيصال التحويل وهنراجعه مع قسم الحسابات ونتأكد من وصول المبلغ، وهنأكد لحضرتك بمجرد الانتهاء من المراجعة.",
+    "status": "pending_approval",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

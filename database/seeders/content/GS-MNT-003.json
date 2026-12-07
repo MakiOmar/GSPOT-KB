@@ -1,0 +1,24 @@
+{
+    "code": "GS-MNT-003",
+    "category_slug": "maintenance",
+    "title": "ضمان الصيانة – Repair Warranty",
+    "title_en_search": "GS-MNT-003 ضمان الصيانة – Repair Warranty ضمان الصيانة، 14 يوم، رجوع العطل، Repair Warranty",
+    "description": "مدة ضمان الصيانة\n14 يوم\n\n**سياسة Games Spot:**\n\nمدة ضمان الصيانة 14 يومًا.\n\n**إجراءات التعامل مع شكوى خلال فترة الضمان:**\n\n1. مراجعة فاتورة الصيانة السابقة.\n2. التأكد من تاريخ الصيانة وحالة الضمان.\n3. مراجعة العطل الذي تم إصلاحه.\n4. تحويل الجهاز أو الدراع للفحص الفني.\n\n**تعليمات للموظف:** عدم وعد العميل بإصلاح عطل جديد مجانًا قبل مراجعة التيم الفني.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "الصيانة عندنا عليها ضمان لمدة 14 يوم، ولو واجهت حضرتك أي مشكلة بعد الصيانة خلال فترة الضمان، تقدر تتواصل معانا ونراجع المشكلة مع التيم الفني.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

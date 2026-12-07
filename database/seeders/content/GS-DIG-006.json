@@ -1,0 +1,24 @@
+{
+    "code": "GS-DIG-006",
+    "category_slug": "digital-games-accounts",
+    "title": "إعادة تركيب الأكونت بعد حذفه",
+    "title_en_search": "GS-DIG-006 إعادة تركيب الأكونت بعد حذفه",
+    "description": "**الحالات التي ينطبق عليها الإجراء:**\n- حذف يوزر اللعبة بالغلط.\n- عمل Factory Reset للجهاز.\n- فقدان يوزر اللعبة من الجهاز.\n\n**خطوات الحل للموظف:**\n\n1. طلب رقم تليفون العميل.\n2. مراجعة بيانات الأكونت على السيستم.\n3. توجيه العميل لاختيار Add User ثم Get Started.\n4. استلام كود تسجيل الدخول الموجود أسفل الـ QR Code.\n5. إعادة تسجيل الدخول للأكونت الخاص باللعبة.\n6. التأكد من تشغيل اللعبة حسب نوع الأكونت Primary أو Secondary.\n\n**سياسة الشركة:**\n\nإعادة تركيب الأكونت على نفس الجهاز متاحة بدون مشكلة، ولا يشترط حضور العميل للفرع.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "مفيش أي مشكلة يا فندم، حضرتك تقدر تركب الأكونت تاني على جهازك.\n\nكل اللي عليك تعمله إنك تختار Add User وبعدها Get Started، وتبعتلنا الكود الموجود تحت الـ QR Code، والتيم المختص هيساعد حضرتك في إعادة تركيب الأكونت.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

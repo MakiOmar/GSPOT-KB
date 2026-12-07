@@ -1,0 +1,24 @@
+{
+    "code": "GS-WAR-003",
+    "category_slug": "warranty-replacement",
+    "title": "تكرار استبدال الجهاز خلال الضمان",
+    "title_en_search": "GS-WAR-003 تكرار استبدال الجهاز خلال الضمان تكرار الاستبدال، جهاز بديل، تجديد الضمان، Replacement",
+    "description": "**سياسة Games Spot:**\n\n- لا يوجد حد أقصى لعدد مرات استبدال الجهاز خلال فترة ضمان الاستبدال.\n- يتم استبدال الجهاز في كل مرة يثبت فيها وجود عطل مشمول بالضمان.\n- لا يتحمل العميل أي تكلفة إضافية مقابل الاستبدال بنفس الموديل.\n- يتم تجديد الضمان من تاريخ آخر استبدال طبقًا للسياسة المعتمدة.\n- تخضع جميع عمليات الاستبدال للفحص الفني وشروط الضمان.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "مفيش حد أقصى لعدد مرات الاستبدال، طالما الجهاز داخل فترة ضمان الاستبدال والمشكلة مشمولة بالضمان، هنستبدله لحضرتك بدون أي تكلفة إضافية.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

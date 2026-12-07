@@ -1,0 +1,24 @@
+{
+    "code": "GS-CS-003",
+    "category_slug": "digital-games-accounts",
+    "title": "طلب التحدث مع الإدارة",
+    "title_en_search": "GS-CS-003 طلب التحدث مع الإدارة مدير الشركة، الإدارة، مسؤول، تصعيد شكوى، Manager، Escalation",
+    "description": "**سياسة Games Spot:**\n\n- يتم تسجيل بيانات العميل وسبب طلب التحدث مع الإدارة.\n- يتم تحويل الطلب إلى المدير أو المسؤول المختص.\n- تتولى الشركة التواصل مع العميل مرة أخرى.\n- لا يتم تحويل المكالمة مباشرة إلى الإدارة.\n- تتم متابعة الطلب حتى التواصل مع العميل.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "أكيد يا فندم، هنسجل بيانات حضرتك ونرفع طلبك للمسؤول المختص، وهيتم التواصل مع حضرتك في أسرع وقت ممكن.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

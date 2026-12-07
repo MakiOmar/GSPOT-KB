@@ -1,0 +1,49 @@
+{
+    "code": "GS-DIG-002",
+    "category_slug": "digital-games-accounts",
+    "title": "تركيب الألعاب على PS5 من المنزل",
+    "title_en_search": "GS-DIG-002 تركيب الألعاب على PS5 من المنزل",
+    "description": "**المعلومة الأساسية**\n\nالعميل يقدر ينزل اللعبة من البيت بدون الحاجة لزيارة أي فرع من فروع Games Spot.",
+    "symptoms": "",
+    "steps": [
+        {
+            "title": "الخطوة 1 – Add User",
+            "body": "العميل يعمل يوزر جديد على جهاز البلايستيشن."
+        },
+        {
+            "title": "الخطوة 2 – Get Started",
+            "body": "العميل يضغط على Get Started."
+        },
+        {
+            "title": "الخطوة 3 – QR Code",
+            "body": "هيظهر QR Code وتحته كود تسجيل الدخول. العميل يبعت الكود لموظف Games Spot المختص."
+        },
+        {
+            "title": "الخطوة 4 – Sign In",
+            "body": "الموظف يسجل الدخول للأكونت المخصص للعميل باستخدام الكود."
+        },
+        {
+            "title": "الخطوة 5 – Download",
+            "body": "العميل يقدر يبدأ تحميل اللعبة من جهازه في البيت."
+        },
+        {
+            "title": "تعليمات للموظف",
+            "body": "- مش لازم العميل يزور الفرع لتركيب اللعبة.\n- ممنوع مشاركة الإيميل أو الباسورد الخاص بأكونت اللعبة مع العميل.\n- تسجيل الدخول يتم بواسطة الموظف المختص."
+        }
+    ],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "حضرتك مش محتاج تيجي الفرع، تقدر تنزل اللعبة وإنت في البيت عادي.\n\nكل اللي عليك تعمله إنك تختار Add User على جهاز الـ PS5، وبعدها Get Started، وهيظهر لحضرتك QR Code وتحته كود تسجيل الدخول.\n\nابعتلنا الكود ده، والتيم المختص هيساعدك في تسجيل الدخول وتحميل اللعبة.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

@@ -1,0 +1,24 @@
+{
+    "code": "GS-DIG-013",
+    "category_slug": "digital-games-accounts",
+    "title": "تصعيد مشاكل الأكونتات",
+    "title_en_search": "GS-DIG-013 تصعيد مشاكل الأكونتات",
+    "description": "القسم المسؤول\nAccounts Team\n\nمدة حل المشكلة\n24–48 ساعة\n\n**إجراءات التصعيد:**\n\n1. مراجعة بيانات العميل والأكونت على السيستم.\n2. تنفيذ خطوات الحل الموجودة في الـ Knowledge Base.\n3. في حالة عدم حل المشكلة، تسجيلها في الـ Escalation.\n4. تحويل المشكلة إلى Accounts Team.\n5. حل المشكلة خلال يوم إلى يومين.\n6. التأكد من حل المشكلة قبل إغلاق الشكوى.\n\n**البيانات المقترح تسجيلها عند التصعيد:**\n\n| البيانات | التفاصيل |\n|---|---|\n| Customer Name | اسم العميل |\n| Phone Number | رقم التليفون |\n| Game Name | اسم اللعبة |\n| Console | PS4 / PS5 |\n| Account Type | Primary / Secondary |\n| Problem | وصف المشكلة |\n| Warranty Status | حالة الضمان |\n| Actions Taken | الخطوات اللي الموظف نفذها |\n| Attachments | صورة المشكلة إن وجدت |\n\n**ممنوع على الموظف:**\n\n- تصعيد المشكلة بدون تنفيذ خطوات الحل الأساسية.\n- وعد العميل بمدة أقل من المدة المعتمدة دون تأكيد.\n- إغلاق الشكوى قبل التأكد من حلها.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "تم تسجيل المشكلة وتحويلها للقسم المختص، وهيتم حلها لحضرتك خلال 24 إلى 48 ساعة. بنشكرك على صبرك وثقتك في Games Spot.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

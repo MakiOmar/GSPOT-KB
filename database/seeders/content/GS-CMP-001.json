@@ -1,0 +1,24 @@
+{
+    "code": "GS-CMP-001",
+    "category_slug": "complaints-escalation",
+    "title": "تسجيل شكوى وتصعيد",
+    "title_en_search": "GS-CMP-001 تسجيل شكوى وتصعيد",
+    "description": "تسجيل شكوى وتصعيد",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "هنراجع الحالة مع الفريق المختص وهنرجعلك بالتحديث.",
+    "status": "draft",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "stub",
+    "internal_notes": null,
+    "normalized": true
+}

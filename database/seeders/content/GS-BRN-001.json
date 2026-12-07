@@ -1,0 +1,24 @@
+{
+    "code": "GS-BRN-001",
+    "category_slug": "branches-info",
+    "title": "مواعيد عمل الفروع",
+    "title_en_search": "GS-BRN-001 مواعيد عمل الفروع",
+    "description": "**سياسة Games Spot:**\n\nجميع الفروع تعمل طوال أيام الأسبوع بنفس مواعيد العمل.\n\n| اليوم | موعد الفتح | موعد الإغلاق |\n|---|---|---|\n| السبت إلى الخميس | 11 صباحًا | 11 مساءً |\n| الجمعة | بعد صلاة الجمعة | 11 مساءً |",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "كل فروع Games Spot شغالة يوميًا من الساعة 11 صباحًا لحد 11 مساءً، ما عدا يوم الجمعة بنفتح بعد صلاة الجمعة لحد الساعة 11 مساءً.",
+    "status": "pending_approval",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": "مقترح للديفيلوبر: إمكانية تعديل مواعيد العمل في رمضان والأعياد والمناسبات الرسمية من لوحة التحكم.",
+    "normalized": true
+}

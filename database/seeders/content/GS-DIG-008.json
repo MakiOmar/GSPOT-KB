@@ -1,0 +1,24 @@
+{
+    "code": "GS-DIG-008",
+    "category_slug": "digital-games-accounts",
+    "title": "نقل الأكونتات إلى جهاز جديد",
+    "title_en_search": "GS-DIG-008 نقل الأكونتات إلى جهاز جديد",
+    "description": "**سياسة الشركة:**\n\nعند تغيير الجهاز من PS5 إلى PS5 أو من PS4 إلى PS4، يجب إلغاء تفعيل الـ Primary على الجهاز القديم قبل تركيبه على الجهاز الجديد.\n\n**خطوات إلغاء التفعيل على PS5:**\n\n1. الدخول على اليوزر الخاص باللعبة.\n2. Settings.\n3. Users and Accounts.\n4. Other.\n5. Console Sharing and Offline Play.\n6. Disable.\n\n**خطوات إلغاء التفعيل على PS4:**\n\n1. الدخول على اليوزر الخاص باللعبة.\n2. Settings.\n3. Account Management.\n4. Activate as Your Primary PS4.\n5. Deactivate.\n\n**بعد إلغاء التفعيل:**\n\nيتم التواصل مع Games Spot لإعادة تركيب الأكونت على الجهاز الجديد بالطريقة المعتادة.\n\n**تنبيه للموظف:** لازم تنبه العميل قبل بيع جهازه إنه يعمل Deactivate لجميع أكونتات الـ Primary.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "حضرتك تقدر تنقل ألعابك على الجهاز الجديد، بس لازم تعمل Deactivate للأكونتات الـ Primary من الجهاز القديم قبل ما تبيعه، وبعدها تتواصل معانا عشان نركبلك الألعاب على الجهاز الجديد.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

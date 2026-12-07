@@ -1,0 +1,24 @@
+{
+    "code": "GS-BRN-002",
+    "category_slug": "branches-info",
+    "title": "مواعيد خدمة العملاء",
+    "title_en_search": "GS-BRN-002 مواعيد خدمة العملاء",
+    "description": "**سياسة Games Spot:**\n\n| الخدمة | مواعيد العمل |\n|---|---|\n| الكول سنتر (Call Center) | 24 ساعة طوال أيام الأسبوع |\n| السوشيال ميديا (Social Media) | 24 ساعة طوال أيام الأسبوع |\n\n- يمكن للعملاء التواصل مع خدمة العملاء في أي وقت.\n- مواعيد خدمة العملاء مستقلة عن مواعيد عمل الفروع.\n- يتم متابعة استفسارات العملاء وشكاواهم على مدار اليوم.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "خدمة عملاء Games Spot متاحة 24 ساعة طوال أيام الأسبوع، سواء عن طريق الكول سنتر أو السوشيال ميديا، وتقدر تتواصل معانا في أي وقت.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

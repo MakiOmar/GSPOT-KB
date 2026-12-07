@@ -1,0 +1,33 @@
+{
+    "code": "GS-DIG-015",
+    "category_slug": "digital-games-accounts",
+    "title": "اللعبة غير موجودة في الـ Game Library",
+    "title_en_search": "GS-DIG-015 اللعبة غير موجودة في الـ Game Library",
+    "description": "**الأسباب المحتملة:**\n\n- مشكلة مؤقتة في الاتصال بالإنترنت أو مزامنة التراخيص.\n- الأكونت المخصص للعميل لا يحتوي على اللعبة المطلوبة.",
+    "symptoms": "",
+    "steps": [
+        {
+            "title": "الحالة الأولى: مشكلة في الـ Licenses",
+            "body": "**PS5**\n\nSettings → Users and Accounts → Other → Restore Licenses\n\n**PS4**\n\nSettings → Account Management → Restore Licenses\n\nبعد تنفيذ الخطوات، يتم الرجوع إلى الـ Game Library والتأكد من ظهور اللعبة."
+        },
+        {
+            "title": "الحالة الثانية: الأكونت لا يمتلك اللعبة",
+            "body": "- مراجعة الأكونت والتأكد من عدم امتلاكه للعبة المطلوبة.\n- استبدال الأكونت بأكونت آخر يحتوي على اللعبة الصحيحة.\n- التأكد من ظهور اللعبة وإمكانية تحميلها.\n\n**تعليمات للموظف:** لو ثبت إن الأكونت لا يمتلك اللعبة، يتم استبداله بدلًا من تكرار خطوات Restore Licenses."
+        }
+    ],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "ممكن تكون المشكلة بسبب عدم تحديث تراخيص الألعاب، هنعمل Restore Licenses مع حضرتك ونتأكد من ظهور اللعبة. ولو اتضح إن الأكونت مش موجود عليه اللعبة المطلوبة، هيتم استبداله لحضرتك.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

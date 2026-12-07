@@ -1,0 +1,33 @@
+{
+    "code": "GS-DIG-004",
+    "category_slug": "digital-games-accounts",
+    "title": "ظهور علامة القفل على اللعبة 🔒",
+    "title_en_search": "GS-DIG-004 ظهور علامة القفل على اللعبة 🔒",
+    "description": "**Problem:** Game Locked – PS5\n\n**التحقق المبدئي (Initial Verification)**\n\n- سؤال العميل عن رقم التليفون المسجل وقت الشراء.\n- مراجعة بيانات اللعبة على السيستم.\n- التأكد من نوع الأكونت: Primary أو Secondary.\n- تحديد خطوات الحل بناءً على نوع الأكونت.",
+    "symptoms": "",
+    "steps": [
+        {
+            "title": "الحالة الأولى: Primary Account",
+            "body": "المشكلة المحتملة هي عدم تفعيل خاصية Console Sharing على يوزر اللعبة.\n\n1. الدخول على اليوزر الخاص باللعبة، واستخدام الـ PIN الداخلي المعتمد لو اليوزر عليه قفل.\n2. الدخول على Settings ثم Users and Accounts.\n3. اختيار Other ثم Console Sharing and Offline Play.\n4. الضغط على Enable.\n5. الرجوع لليوزر الشخصي للعميل والتأكد من اختفاء القفل وتشغيل اللعبة."
+        },
+        {
+            "title": "الحالة الثانية: Secondary Account",
+            "body": "المشكلة المحتملة هي إن الأكونت عمل Sign Out.\n\n1. الدخول على يوزر اللعبة ثم Settings ثم Users and Accounts.\n2. الضغط على Sign In، وهيظهر QR Code وتحته كود تسجيل الدخول.\n3. استلام الكود من العميل وإعادة تسجيل الدخول بواسطة الموظف المختص.\n4. التأكد من اتصال الجهاز بالإنترنت وتشغيل اللعبة من اليوزر الخاص بها."
+        }
+    ],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "ممكن رقم التليفون اللي حضرتك سجلت بيه وقت شراء اللعبة؟ وهل اللعبة Primary ولا Secondary؟\n\nهنراجع بيانات الأكونت على السيستم ونمشي مع حضرتك خطوة بخطوة لحل المشكلة.",
+    "status": "published",
+    "featured": true,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": "ملاحظة داخلية: الـ PIN اللي حددته هنخليه في الجزء المخصص للموظفين، مش في الردود العامة الجاهزة للعملاء. والصور الحالية توضيحية، ونقدر نستبدلها بصور فعلية من أجهزة الشركة عند تجهيز النسخة النهائية.",
+    "normalized": true
+}

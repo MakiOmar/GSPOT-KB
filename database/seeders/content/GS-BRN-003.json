@@ -1,0 +1,24 @@
+{
+    "code": "GS-BRN-003",
+    "category_slug": "branches-info",
+    "title": "الخدمات المتاحة في جميع الفروع",
+    "title_en_search": "GS-BRN-003 الخدمات المتاحة في جميع الفروع",
+    "description": "**سياسة Games Spot:**\n\nجميع الفروع تقدم نفس الخدمات دون استثناء.\n\n| الخدمة | التوفر |\n|---|---|\n| بيع الأجهزة الجديدة والمستعملة | |\n| بيع الدراعات والإكسسوارات | |\n| بيع وتحميل الألعاب الرقمية | |\n| صيانة الأجهزة والدراعات | |\n| شراء الأجهزة المستعملة | |\n| استبدال الأجهزة والدراعات | |\n| التقسيط | |\n| خدمات الضمان وما بعد البيع | |",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "كل فروع Games Spot بتقدم نفس الخدمات، سواء البيع أو الشراء أو الاستبدال أو الصيانة أو الألعاب الرقمية أو التقسيط، وتقدر تتوجه لأي فرع يناسبك.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

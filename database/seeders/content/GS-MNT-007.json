@@ -1,0 +1,24 @@
+{
+    "code": "GS-MNT-007",
+    "category_slug": "maintenance",
+    "title": "استلام وتسليم أجهزة الصيانة",
+    "title_en_search": "GS-MNT-007 استلام وتسليم أجهزة الصيانة فروع الصيانة، تسليم جهاز، استلام جهاز، Maintenance Branches، Drop-off، Pickup",
+    "description": "**Maintenance Drop-off & Pickup**\n\n**سياسة Games Spot:**\n\n- جميع فروع Games Spot تستقبل أجهزة ودراعات الصيانة.\n- العميل يقدر يسلم الجهاز في أي فرع مناسب ليه.\n- يتم استلام الجهاز بعد انتهاء الصيانة من نفس الفرع اللي تم تسليمه فيه.\n- لا يحتاج العميل للتوجه إلى مقر الصيانة الرئيسي.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "الصيانة متوفرة في جميع فروع Games Spot، حضرتك تقدر تسلم الجهاز في أقرب فرع ليك وتستلمه من نفس الفرع بعد انتهاء الصيانة، والكشف مجاني بالكامل.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

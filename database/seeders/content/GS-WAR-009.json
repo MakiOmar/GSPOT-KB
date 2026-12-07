@@ -1,0 +1,24 @@
+{
+    "code": "GS-WAR-009",
+    "category_slug": "warranty-replacement",
+    "title": "انتهاء الضمان أثناء وجود الجهاز في الصيانة",
+    "title_en_search": "GS-WAR-009 انتهاء الضمان أثناء وجود الجهاز في الصيانة",
+    "description": "**سياسة Games Spot:**\n\n- يتم اعتماد تاريخ استلام الجهاز من العميل للصيانة كمرجع لتحديد حالة الضمان.\n- إذا تم استلام الجهاز خلال فترة الضمان، يتم التعامل مع الحالة باعتبارها داخل الضمان.\n- انتهاء مدة الضمان أثناء وجود الجهاز في الصيانة لا يلغي حق العميل في معالجة العطل الذي تم استلام الجهاز بسببه.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "طالما حضرتك سلمت الجهاز للصيانة قبل انتهاء الضمان، بنعتمد تاريخ استلام الجهاز عندنا، وهنكمل التعامل مع المشكلة طبقًا لشروط الضمان.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

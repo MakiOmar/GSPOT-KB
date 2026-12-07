@@ -1,0 +1,24 @@
+{
+    "code": "GS-MNT-005",
+    "category_slug": "maintenance",
+    "title": "تحديد خصم ضمان الصيانة",
+    "title_en_search": "GS-MNT-005 تحديد خصم ضمان الصيانة خصم الصيانة، ضمان الصيانة، Repair Discount",
+    "description": "**Repair Warranty Discount**\n\n- نسبة الخصم غير ثابتة.\n- يتم تحديد الخصم حسب حالة الجهاز وطبيعة العطل.\n- يتم تحديد التكلفة بعد الفحص الفني.\n- لا يحق لموظف الكول سنتر وعد العميل بنسبة خصم محددة قبل مراجعة الحالة.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "نسبة الخصم بتتحدد حسب حالة الجهاز وطبيعة المشكلة، وبعد الكشف التيم المختص هيبلغ حضرتك بالتكلفة بعد الخصم.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

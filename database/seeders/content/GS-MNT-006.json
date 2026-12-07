@@ -1,0 +1,24 @@
+{
+    "code": "GS-MNT-006",
+    "category_slug": "maintenance",
+    "title": "خدمات الصيانة المتاحة",
+    "title_en_search": "GS-MNT-006 خدمات الصيانة المتاحة",
+    "description": "**تعليمات للموظف:** توفر خدمة الصيانة لا يعني ضمان إمكانية إصلاح كل جهاز، والقرار النهائي بعد الفحص الفني.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "متوفر عندنا صيانة أجهزة PS4 وPS5 والدراعات، سواء أعطال هاردوير أو سوفت وير، بالإضافة لخدمات التنظيف الداخلي وتغيير الأنالوج وتركيب Hall Effect، والكشف على الجهاز مجاني بالكامل.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

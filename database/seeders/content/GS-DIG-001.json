@@ -1,0 +1,24 @@
+{
+    "code": "GS-DIG-001",
+    "category_slug": "digital-games-accounts",
+    "title": "الفرق بين Primary وSecondary",
+    "title_en_search": "GS-DIG-001 الفرق بين Primary وSecondary",
+    "description": "| المقارنة | Primary | Secondary |\n|---|---|---|\n| اللعب بدون إنترنت | متاح | غير متاح |\n| اللعب مع إنترنت | متاح | متاح |\n| اللعب من اليوزر الشخصي | متاح | غير متاح |\n| اللعب من يوزر اللعبة | غير إلزامي | إلزامي |\n| الأجهزة | PS4 & PS5 | PS4 & PS5 |\n\n**معلومة مهمة للموظف:**\n\nالـ Secondary بيحتاج اتصال بالإنترنت للتحقق من ترخيص اللعبة، ومش بيستهلك إنترنت بشكل ملحوظ أثناء التحقق نفسه. استهلاك الإنترنت الخاص بالأونلاين والتحديثات موضوع منفصل.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "الفرق بين الـ Primary والـ Secondary بسيط جدًا يا فندم:\n\n*Primary:* تقدر تلعب من أي يوزر على جهازك، سواء كنت متصل بالإنترنت أو لأ.\n\n*Secondary:* لازم يكون جهازك متصل بالإنترنت وتلعب من اليوزر الخاص باللعبة، والاتصال ده بيكون للتحقق من ترخيص اللعبة ومش بيستهلك نت بشكل ملحوظ.",
+    "status": "published",
+    "featured": true,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

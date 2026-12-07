@@ -1,0 +1,24 @@
+{
+    "code": "GS-FIN-002",
+    "category_slug": "finance-payments",
+    "title": "استرداد المبالغ المدفوعة بالزيادة",
+    "title_en_search": "GS-FIN-002 استرداد المبالغ المدفوعة بالزيادة",
+    "description": "**الإجراء التشغيلي المعتمد:**\n\n- يستقبل الكول سنتر طلب العميل ويسجل تفاصيل المبلغ المدفوع.\n- يتم تصعيد الطلب إلى قائد الفريق (Team Leader).\n- يتولى قائد الفريق التنسيق مع قسم الحسابات لمراجعة التحويل.\n- بعد التأكد من وجود مبلغ زائد، يتم استكمال إجراءات الاسترداد.\n- يتم إبلاغ العميل بنتيجة الطلب.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "ولا يهم حضرتك، هنسجل طلب استرداد المبلغ الزائد ونراجعه مع قسم الحسابات، وهنرجع لحضرتك بالتأكيد والإجراءات المطلوبة.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

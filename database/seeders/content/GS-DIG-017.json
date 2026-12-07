@@ -1,0 +1,24 @@
+{
+    "code": "GS-DIG-017",
+    "category_slug": "digital-games-accounts",
+    "title": "اللعب أونلاين واشتراك PlayStation Plus",
+    "title_en_search": "GS-DIG-017 اللعب أونلاين واشتراك PlayStation Plus",
+    "description": "**المعلومات الأساسية للموظف:**\n\n- معظم الألعاب المدفوعة تتطلب اشتراك PlayStation Plus للعب أونلاين.\n- الألعاب التي تعمل أونلاين فقط وتتطلب PS Plus يجب توضيح متطلباتها للعميل قبل الشراء.\n- شراء اللعبة لا يعني الحصول على اشتراك PS Plus.\n- بعض الألعاب المجانية مثل Fortnite وWarzone لا تتطلب اشتراك PS Plus للعب أونلاين.\n\n**خطوات التعامل مع المشكلة:**\n\n1. معرفة اسم اللعبة.\n2. التأكد من متطلبات تشغيل اللعبة.\n3. التأكد من وجود اشتراك PS Plus ساري.\n4. توضيح الاشتراك المطلوب للعميل في حالة عدم وجوده.\n\n**تعليمات البيع:**\n\nيجب إبلاغ العميل قبل شراء أي لعبة تتطلب اشتراك PS Plus، لتجنب حدوث مشاكل بعد الشراء.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "حضرتك اللعبة دي بتحتاج اشتراك PlayStation Plus عشان تقدر تلعب أونلاين، وتقدر تشترك من خلال Games Spot عادي.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

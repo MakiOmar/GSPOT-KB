@@ -1,0 +1,24 @@
+{
+    "code": "GS-CS-002",
+    "category_slug": "digital-games-accounts",
+    "title": "مدة حل شكاوى العملاء",
+    "title_en_search": "GS-CS-002 مدة حل شكاوى العملاء شكوى، تأخير، حل المشكلة، متابعة الشكوى، Complaint",
+    "description": "**سياسة Games Spot:**\n\n- يتم التعامل مع شكاوى العملاء فور استقبالها دون تأخير.\n- تختلف مدة حل الشكوى حسب طبيعتها والإجراءات المطلوبة.\n- يتم إعطاء الأولوية لحل المشكلة في أسرع وقت ممكن.\n- تتم متابعة الشكوى مع المسؤول المختص حتى حلها.\n- لا يتم وعد العميل بمدة محددة دون الرجوع للمسؤول المختص.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "شكوى حضرتك محل اهتمامنا، وهنبدأ نتابعها فورًا مع المسؤول المختص عشان نحل المشكلة في أسرع وقت ممكن.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

@@ -1,0 +1,49 @@
+{
+    "code": "GS-ORD-002",
+    "category_slug": "orders-online",
+    "title": "تعديل عنوان التوصيل",
+    "title_en_search": "GS-ORD-002 تعديل عنوان التوصيل",
+    "description": "تعديل عنوان التوصيل",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "هنراجع الحالة مع الفريق المختص وهنرجعلك بالتحديث.",
+    "status": "draft",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": {
+        "nodes": [
+            {
+                "id": "start",
+                "question": "هل الشحنة خرجت مع شركة الشحن؟",
+                "options": [
+                    {
+                        "label": "لا",
+                        "next": "before"
+                    },
+                    {
+                        "label": "نعم",
+                        "next": "after"
+                    }
+                ]
+            },
+            {
+                "id": "before",
+                "result": "حوّل الطلب لمسؤول Online لتعديل العنوان."
+            },
+            {
+                "id": "after",
+                "result": "العميل يتواصل مع شركة الشحن مباشرة."
+            }
+        ]
+    },
+    "source": "stub",
+    "internal_notes": null,
+    "normalized": true
+}

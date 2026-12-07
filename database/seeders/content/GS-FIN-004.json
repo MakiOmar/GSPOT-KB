@@ -1,0 +1,24 @@
+{
+    "code": "GS-FIN-004",
+    "category_slug": "finance-payments",
+    "title": "مشاكل عمليات الدفع بالتقسيط",
+    "title_en_search": "GS-FIN-004 مشاكل عمليات الدفع بالتقسيط",
+    "description": "**الإجراء التشغيلي المعتمد:**\n\n- عمليات التقسيط تتم مباشرة بين العميل وشركة التقسيط.\n- Games Spot ليست مسؤولة عن معالجة مشاكل حساب العميل لدى شركة التقسيط.\n- في حالة رفض العملية أو خصم مبلغ دون إتمام الشراء، يجب على العميل التواصل مع شركة التقسيط مباشرة.\n- يمكن للكول سنتر توضيح ذلك للعميل ومساعدته بمعلومات عملية الشراء من جانب Games Spot.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "حضرتك عملية التقسيط بتتم مباشرة مع شركة التقسيط، فلو فيه مشكلة في الخصم أو حسابك، لازم تتواصل مع الشركة نفسها عشان تراجع العملية وتساعدك في حلها.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

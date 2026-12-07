@@ -1,0 +1,24 @@
+{
+    "code": "GS-DIG-007",
+    "category_slug": "digital-games-accounts",
+    "title": "نقل الألعاب من PS4 إلى PS5",
+    "title_en_search": "GS-DIG-007 نقل الألعاب من PS4 إلى PS5",
+    "description": "**سياسة Games Spot عند الترقية من PS4 إلى PS5:**\n\n| نوع الأكونت | إمكانية النقل |\n|---|---|\n| Primary PS4 → Primary PS5 | غير متاح |\n| Secondary PS4 → Secondary PS5 | متاح |\n\n**سبب عدم إمكانية نقل الـ Primary:**\n\nالـ Primary الخاص بجهاز PS4 بيتباع بشكل منفصل عن الـ Primary الخاص بجهاز PS5، لأن كل جهاز ليه تفعيل مستقل.\n\n**خطوات التعامل مع العميل:**\n\n1. طلب رقم تليفون العميل.\n2. مراجعة الألعاب المسجلة على السيستم.\n3. تحديد نوع كل أكونت.\n4. مساعدة العميل في نقل أكونتات الـ Secondary.\n5. توضيح سياسة الـ Primary للعميل.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "لو حضرتك غيرت جهازك من PS4 لـ PS5، تقدر تنقل الألعاب اللي اشتريتها Secondary عادي.\n\nأما الألعاب الـ Primary، فمينفعش تتنقل من PS4 لـ PS5، لأن كل جهاز ليه تفعيل Primary مستقل وبيتباع بشكل منفصل.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

@@ -1,0 +1,24 @@
+{
+    "code": "GS-FIN-005",
+    "category_slug": "finance-payments",
+    "title": "استرداد قيمة الأوردر الملغي",
+    "title_en_search": "GS-FIN-005 استرداد قيمة الأوردر الملغي",
+    "description": "**الإجراء التشغيلي المعتمد:**\n\n- يستقبل الكول سنتر طلب العميل ويسجل بيانات الأوردر والمبلغ المدفوع.\n- يتم تصعيد الطلب إلى قائد الفريق (Team Leader).\n- يتولى قائد الفريق التنسيق مع قسم الحسابات.\n- يتم استكمال إجراءات رد المبلغ للعميل.\n- يتابع الكول سنتر مع العميل حتى تأكيد الاسترداد.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "بنعتذر لحضرتك عن إلغاء الأوردر، هنرفع طلب استرداد المبلغ لقائد الفريق وقسم الحسابات، وهنبلغ حضرتك بمجرد إتمام عملية الاسترداد.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

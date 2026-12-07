@@ -1,0 +1,125 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/cairo/index.css';
+
+@plugin "@tailwindcss/typography";
+
+@source '../views/guide/**/*.blade.php';
+@source '../views/components/guide/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Cairo Variable', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Numbered task steps */
+.guide-steps {
+    counter-reset: step;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.guide-steps > li {
+    counter-increment: step;
+    position: relative;
+    padding-inline-start: 3rem;
+}
+
+.guide-steps > li::before {
+    content: counter(step);
+    position: absolute;
+    inset-inline-start: 0;
+    top: 0;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 9999px;
+    background: #059669;
+    color: #fff;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Annotated screenshots: marks are positioned in percent of the image */
+.guide-shot {
+    position: relative;
+    display: block;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    border: 1px solid #d1d5db;
+    background: #f3f4f6;
+}
+
+.guide-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.guide-mark {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 9999px;
+    background: #dc2626;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #fff;
+    box-shadow: 0 1px 4px rgb(0 0 0 / 0.4);
+}
+
+.guide-box-frame {
+    position: absolute;
+    border: 3px solid #dc2626;
+    border-radius: 0.5rem;
+    pointer-events: none;
+}
+
+.guide-prose p,
+.guide-prose li {
+    line-height: 2;
+}
+
+.guide-prose code {
+    direction: ltr;
+    unicode-bidi: isolate;
+    white-space: nowrap;
+    background: #f3f4f6;
+    padding: 0.1rem 0.4rem;
+    border-radius: 0.25rem;
+    font-size: 0.85em;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+
+    body {
+        background: #fff !important;
+    }
+
+    .print-full {
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .guide-shot,
+    .guide-card {
+        break-inside: avoid;
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "code": "GS-ORD-001",
+    "category_slug": "orders-online",
+    "title": "إلغاء الأوردر",
+    "title_en_search": "GS-ORD-001 إلغاء الأوردر",
+    "description": "إلغاء الأوردر",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "هنراجع الحالة مع الفريق المختص وهنرجعلك بالتحديث.",
+    "status": "draft",
+    "featured": true,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": {
+        "nodes": [
+            {
+                "id": "start",
+                "question": "هل الشحنة خرجت مع شركة الشحن؟",
+                "options": [
+                    {
+                        "label": "لا",
+                        "next": "before"
+                    },
+                    {
+                        "label": "نعم",
+                        "next": "after"
+                    }
+                ]
+            },
+            {
+                "id": "before",
+                "result": "الموظف يستطيع إلغاء الأوردر حتى لو تم تجهيزه."
+            },
+            {
+                "id": "after",
+                "result": "لا يتم إلغاء الأوردر؛ العميل يتابع مع شركة الشحن."
+            }
+        ]
+    },
+    "source": "stub",
+    "internal_notes": null,
+    "normalized": true
+}

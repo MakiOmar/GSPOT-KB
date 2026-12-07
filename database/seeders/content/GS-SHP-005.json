@@ -1,0 +1,24 @@
+{
+    "code": "GS-SHP-005",
+    "category_slug": "shipping-delivery",
+    "title": "تحديد قيمة مقدم طلب الشحن",
+    "title_en_search": "GS-SHP-005 تحديد قيمة مقدم طلب الشحن",
+    "description": "**سياسة Games Spot:**\n\n- قيمة المقدم ليست ثابتة لجميع الأجهزة.\n- يتم تحديد المقدم بالاتفاق مع موظف الكول سنتر حسب نوع الجهاز وقيمته.\n\n| نوع الجهاز | قيمة المقدم التقريبية |\n|---|---:|\n| بلايستيشن 5 | 5,000 جنيه |\n| بلايستيشن 4 | 2,000–3,000 جنيه |\n\nالأرقام دي أمثلة تقريبية وليست مبالغ إلزامية ثابتة.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "قيمة المقدم بتختلف حسب نوع الجهاز وسعره، وهنحدد مع حضرتك المبلغ المطلوب لتأكيد الأوردر والشحن.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": "مقترح للديفيلوبر: إضافة خانة لتسجيل قيمة المقدم والمبلغ المتبقي على العميل داخل طلب الشحن.",
+    "normalized": true
+}

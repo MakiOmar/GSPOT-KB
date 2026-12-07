@@ -1,0 +1,24 @@
+{
+    "code": "GS-WAR-006",
+    "category_slug": "warranty-replacement",
+    "title": "الملحقات المطلوبة عند استبدال الجهاز",
+    "title_en_search": "GS-WAR-006 الملحقات المطلوبة عند استبدال الجهاز ملحقات الاستبدال، كابلات، دراع، استبدال جهاز، ضمان",
+    "description": "**سياسة Games Spot:**\n\n| حالة الاستبدال | المطلوب من العميل |\n|---|---|\n| استبدال جهاز مستعمل بجهاز جديد | الجهاز وجميع الملحقات التي استلمها عند الشراء |\n| استبدال الجهاز نفسه بسبب عطل مشمول بالضمان | الجهاز فقط، دون الحاجة لإحضار الدراع والكابلات |",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "لو الاستبدال للجهاز نفسه بسبب عطل في الضمان، حضرتك ممكن تجيب الجهاز بس. لكن لو هتستبدل جهاز مستعمل بجهاز جديد، لازم تجيب كل الحاجات اللي استلمتها مع الجهاز وقت الشراء.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

@@ -1,0 +1,24 @@
+{
+    "code": "GS-SHP-003",
+    "category_slug": "shipping-delivery",
+    "title": "تكلفة الشحن",
+    "title_en_search": "GS-SHP-003 تكلفة الشحن",
+    "description": "تكلفة الشحن الحالية لجميع مناطق مصر\n300 جنيه\n\n**الشحن المجاني (Free Shipping)**\n\nقريبًا\n\n**سياسة Games Spot:**\n\n- تكلفة الشحن الحالية ثابتة بقيمة 300 جنيه لجميع مناطق مصر.\n- سيتم توفير الشحن المجاني قريبًا.\n- لم يتم تحديد موعد بدء الشحن المجاني أو شروطه حتى الآن.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Team Leader",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "تكلفة الشحن عندنا 300 جنيه لأي مكان في مصر، والأوردر بيوصل لحضرتك خلال 3 لـ4 أيام بحد أقصى.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Call Center",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": "مقترح للديفيلوبر: إمكانية تعديل تكلفة الشحن وتفعيل الشحن المجاني من لوحة التحكم، بحيث يتم تحديث المعلومات المتاحة للكول سنتر تلقائيًا.",
+    "normalized": true
+}

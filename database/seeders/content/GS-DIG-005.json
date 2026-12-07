@@ -1,0 +1,24 @@
+{
+    "code": "GS-DIG-005",
+    "category_slug": "digital-games-accounts",
+    "title": "ظهور القفل على PS4",
+    "title_en_search": "GS-DIG-005 ظهور القفل على PS4",
+    "description": "| نوع الأكونت | خطوات الحل |\n|---|---|\n| Primary | Settings → Account Management → Activate as Your Primary PS4 → Activate |\n| Secondary | إعادة تسجيل الدخول باستخدام كود الـ Sign In والتأكد من اتصال الإنترنت |\n\n**إغلاق الشكوى (Ticket Closure):** الموظف لازم يتأكد من العميل إن القفل اختفى واللعبة اشتغلت قبل إغلاق الشكوى.\n\nوفي حالة استثنائية لو الخطوات منجحتش، هنسيب إجراء التصعيد لحد ما تحدده إنت.",
+    "symptoms": "",
+    "steps": [],
+    "escalation": {
+        "when": "إذا لم تُحل بالخطوات المعتمدة",
+        "department": "Accounts",
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+    },
+    "approved_reply": "هنراجع الحالة مع الفريق المختص وهنرجعلك بالتحديث.",
+    "status": "published",
+    "featured": false,
+    "customer_safe": true,
+    "responsible_dept": "Accounts",
+    "related_codes": [],
+    "decision_tree": null,
+    "source": "chatgpt-share",
+    "internal_notes": null,
+    "normalized": true
+}

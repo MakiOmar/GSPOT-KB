@@ -83,6 +83,8 @@ php artisan migrate --seed
 | leader@gamesspot.local | team_leader |
 | agent@gamesspot.local | agent |
 
+Admin panel → **النظام → المستخدمون** (admin role only): create/edit users, assign one of those four roles, reset password. See guide page `admin-users`.
+
 ## Article content format
 
 Article text (`description`, `symptoms`, `steps[].body`) is stored as Markdown and rendered on the agent article page with `App\Support\KbMarkdown` (raw HTML is escaped). Fields:

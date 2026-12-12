@@ -43,6 +43,7 @@ Screenshots use `<x-guide.shot file="…" alt="…" caption="…" :marks="[[n, x
 | `admin-articles` | `admin-articles-list`, `admin-approve-confirm`, `admin-article-form-1/2` | `KbArticleResource.php` |
 | `admin-structure` | `admin-categories`, `admin-synonyms`, `admin-tree-form`, `admin-templates` | `KbCategoryResource`, `KbSynonymResource`, `KbDecisionTreeResource` (step builder, `app/Support/KbDecisionTreeForm.php`, preview view), `KbReplyTemplateResource` |
 | `admin-analytics` | `admin-search-logs`, `admin-search-filter`, `admin-feedback` | `KbSearchLogResource`, `KbArticleFeedbackResource` |
+| `admin-users` | (text only for now) | `UserResource.php`, `User::canManageUsers` |
 | `flow`, `start`, `intro`, `faq`, `glossary`, `cheat-*` | none | Process and roles; re-read when workflow changes |
 | `developers` | none | `config/kb.php`, `routes/api.php`, `docs/*.md` |
 

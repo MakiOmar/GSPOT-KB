@@ -109,7 +109,7 @@ return [
             'title' => 'لوحة الإدارة: نظرة عامة',
             'summary' => 'الدخول، القائمة الجانبية، ومن يستطيع فعل ماذا.',
             'audience' => 'manager',
-            'updated' => '2026-12-06',
+            'updated' => '2026-12-12',
         ],
         'admin-articles' => [
             'group' => 'manager',
@@ -131,6 +131,13 @@ return [
             'summary' => 'لوحة المؤشرات، سجل البحث، وتقييم المقالات.',
             'audience' => 'manager',
             'updated' => '2026-12-07',
+        ],
+        'admin-users' => [
+            'group' => 'manager',
+            'title' => 'إدارة المستخدمين والأدوار',
+            'summary' => 'إضافة موظفين ومديرين، تغيير الدور أو كلمة المرور (لمسؤول النظام فقط).',
+            'audience' => 'manager',
+            'updated' => '2026-12-12',
         ],
         'flow' => [
             'group' => 'reference',

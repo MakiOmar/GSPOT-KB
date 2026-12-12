@@ -57,6 +57,24 @@ class User extends Authenticatable implements FilamentUser
             || $this->can('kb.analytics');
     }
 
+    public function canManageUsers(): bool
+    {
+        return $this->hasRole('admin');
+    }
+
+    /**
+     * @return array<string, string>
+     */
+    public static function roleLabels(): array
+    {
+        return [
+            'admin' => 'مسؤول نظام',
+            'manager' => 'مدير',
+            'team_leader' => 'تيم ليدر',
+            'agent' => 'موظف',
+        ];
+    }
+
     public function favorites(): HasMany
     {
         return $this->hasMany(KbFavorite::class);

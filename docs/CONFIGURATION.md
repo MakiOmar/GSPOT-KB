@@ -1,5 +1,13 @@
 # Games Spot KB — Configuration
 
+## Production (VPS)
+
+- Host: `https://kb.gamesspoteg.com` (Traefik on the spot-staging compose stack)
+- Agent: `https://kb.gamesspoteg.com/agent`
+- Admin: `https://kb.gamesspoteg.com/admin`
+- Deploy: git push `MakiOmar/GSPOT-KB` → on the VPS `git -C /opt/spot-staging/kb pull` then rebuild the `kb` service (see POS skill `pos-deploy` / `docs/public-site/VPS_PULL_AND_REBUILD.md`)
+- Compose env: `KB_DOMAIN`, `KB_DB_NAME` in `/opt/spot-staging/.env`; app env via `scripts/configure-kb-env.sh`
+
 ## Local WAMP
 
 - Path: `d:\wamp64\www\gamesspot-kb`

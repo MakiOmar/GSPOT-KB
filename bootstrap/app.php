@@ -14,6 +14,9 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Container is only reachable via Traefik on the Docker network.
+        // Trust forwarded proto/IP so HTTPS and client IP work behind Cloudflare.
+        $middleware->trustProxies(at: '*');
         $middleware->append(SameOriginUrls::class);
         $middleware->redirectGuestsTo(fn () => route('filament.agent.auth.login'));
     })

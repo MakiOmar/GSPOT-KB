@@ -75,6 +75,33 @@ class UserManagementTest extends TestCase
         $this->assertFalse($created->canAccessPanel(Filament::getPanel('admin')));
     }
 
+    public function test_created_admin_can_manage_users(): void
+    {
+        $admin = User::query()->where('email', 'admin@gamesspot.local')->firstOrFail();
+        $adminRole = Role::findByName('admin');
+
+        $this->actingAs($admin);
+
+        Livewire::test(CreateUser::class)
+            ->fillForm([
+                'name' => 'مسؤول جديد',
+                'email' => 'new.admin@gamesspot.local',
+                'password' => 'password',
+                'roles' => [$adminRole->id],
+            ])
+            ->call('create')
+            ->assertHasNoFormErrors();
+
+        $created = User::query()->where('email', 'new.admin@gamesspot.local')->firstOrFail();
+
+        $this->assertTrue($created->hasRole('admin'));
+        $this->assertTrue($created->canManageUsers());
+        $this->assertTrue($created->canAccessPanel(Filament::getPanel('admin')));
+
+        $this->actingAs($created);
+        $this->assertTrue(UserResource::canViewAny());
+    }
+
     public function test_admin_can_change_role_and_password(): void
     {
         $admin = User::query()->where('email', 'admin@gamesspot.local')->firstOrFail();

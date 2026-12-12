@@ -32,7 +32,7 @@ class RolesAndUsersSeeder extends Seeder
         $admin->syncPermissions(Permission::all());
 
         $users = [
-            ['name' => 'مدير النظام', 'email' => 'admin@gamesspot.local', 'role' => 'admin'],
+            ['name' => 'مسؤول النظام', 'email' => 'admin@gamesspot.local', 'role' => 'admin'],
             ['name' => 'مدير الكول سنتر', 'email' => 'manager@gamesspot.local', 'role' => 'manager'],
             ['name' => 'تيم ليدر', 'email' => 'leader@gamesspot.local', 'role' => 'team_leader'],
             ['name' => 'موظف كول سنتر', 'email' => 'agent@gamesspot.local', 'role' => 'agent'],

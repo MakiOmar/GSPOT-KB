@@ -68,8 +68,9 @@ class User extends Authenticatable implements FilamentUser
     public static function roleLabels(): array
     {
         return [
-            'admin' => 'مسؤول نظام',
-            'manager' => 'مدير',
+            // Keep "مسؤول نظام" distinct from "مدير" — managers do not get Users.
+            'admin' => 'مسؤول نظام (إدارة المستخدمين)',
+            'manager' => 'مدير (محتوى واعتماد)',
             'team_leader' => 'تيم ليدر',
             'agent' => 'موظف',
         ];

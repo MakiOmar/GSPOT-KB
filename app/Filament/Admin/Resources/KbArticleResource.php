@@ -10,7 +10,6 @@ use App\Services\KbArticleVersionService;
 use Filament\Actions\Action;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\EditAction;
-use Filament\Forms\Components\KeyValue;
 use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
@@ -18,6 +17,7 @@ use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Notifications\Notification;
 use Filament\Resources\Resource;
+use Filament\Schemas\Components\Fieldset;
 use Filament\Schemas\Components\Section;
 use Filament\Schemas\Components\Utilities\Set;
 use Filament\Schemas\Schema;
@@ -124,12 +124,25 @@ class KbArticleResource extends Resource
                             TextInput::make('title')->label('عنوان الخطوة')->required(),
                             Textarea::make('body')->label('المحتوى')->rows(4)->required(),
                         ])
-                        ->columnSpanFull()
-                        ->collapsible(),
-                    KeyValue::make('escalation')
-                        ->label('التصعيد')
-                        ->keyLabel('المفتاح')
-                        ->valueLabel('القيمة')
+                        ->itemLabel(fn (array $state): ?string => filled($state['title'] ?? null) ? $state['title'] : 'خطوة جديدة')
+                        ->addActionLabel('إضافة إلى الخطوات')
+                        ->deletable()
+                        ->reorderable()
+                        ->collapsible()
+                        ->collapsed()
+                        ->extraAttributes([
+                            // Accordion: opening one step collapses the others.
+                            'x-on:click.capture' => "\$nextTick(() => { const li = \$event.target.closest('.fi-fo-repeater-item'); if (! li || \$event.target.closest('.fi-fo-repeater-item-content') || Alpine.\$data(li).isCollapsed) return; \$el.querySelectorAll('.fi-fo-repeater-item').forEach((other) => { if (other !== li) Alpine.\$data(other).isCollapsed = true }) })",
+                        ])
+                        ->columnSpanFull(),
+                    Fieldset::make('التصعيد')
+                        ->statePath('escalation')
+                        ->schema([
+                            Textarea::make('when')->label('متى يتم التصعيد')->rows(3)->columnSpanFull(),
+                            TextInput::make('department')->label('القسم')->maxLength(100),
+                            Textarea::make('instructions')->label('تعليمات التصعيد')->rows(4)->columnSpanFull(),
+                        ])
+                        ->columns(2)
                         ->columnSpanFull(),
                     Textarea::make('approved_reply')
                         ->label('الرد المعتمد')

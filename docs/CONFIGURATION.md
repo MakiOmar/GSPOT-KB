@@ -83,7 +83,9 @@ php artisan migrate --seed
 | leader@gamesspot.local | team_leader |
 | agent@gamesspot.local | agent |
 
-Admin panel → **النظام → المستخدمون** (admin role only): create/edit users, assign one of those four roles, reset password. See guide page `admin-users`.
+Admin panel → **النظام → المستخدمون** (admin role only): create/edit users, assign one of those four roles, reset password, and approve or reject self-registrations. See guide page `admin-users`.
+
+Agents can self-register at `/agent/register`. New accounts stay `approval_status=pending` (no panel access) until an admin clicks **قبول** on Users, which assigns the `agent` role.
 
 ## Article content format
 

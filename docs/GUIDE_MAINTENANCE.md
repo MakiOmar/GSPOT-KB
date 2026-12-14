@@ -30,7 +30,7 @@ Screenshots use `<x-guide.shot file="…" alt="…" caption="…" :marks="[[n, x
 
 | Page | Screens | Source that drives it |
 |------|---------|-----------------------|
-| `login` | `login`, `user-menu`, `admin-403` | `app/Filament/Auth/Login.php`, `User::canAccessPanel` |
+| `login` | `login`, `user-menu`, `admin-403` | `app/Filament/Auth/Login.php`, `app/Filament/Auth/Register.php`, `User::canAccessPanel` |
 | `agent-hub` | `agent-hub` | `app/Filament/Agent/Pages/AgentHub.php` and its view (including the «مفضلتي» block) |
 | `agent-search` | `agent-search` | `app/Services/KbSearchService.php` |
 | `agent-category` | `agent-category` | `BrowseCategory.php` and its view |
@@ -43,7 +43,7 @@ Screenshots use `<x-guide.shot file="…" alt="…" caption="…" :marks="[[n, x
 | `admin-articles` | `admin-articles-list`, `admin-approve-confirm`, `admin-article-form-1/2` | `KbArticleResource.php` |
 | `admin-structure` | `admin-categories`, `admin-synonyms`, `admin-tree-form`, `admin-templates` | `KbCategoryResource`, `KbSynonymResource`, `KbDecisionTreeResource` (step builder, `app/Support/KbDecisionTreeForm.php`, preview view), `KbReplyTemplateResource` |
 | `admin-analytics` | `admin-search-logs`, `admin-search-filter`, `admin-feedback` | `KbSearchLogResource`, `KbArticleFeedbackResource` |
-| `admin-users` | (text only for now) | `UserResource.php`, `User::canManageUsers` |
+| `admin-users` | (text only for now) | `UserResource.php`, `User::canManageUsers`, `User::approve` / `reject` |
 | `flow`, `start`, `intro`, `faq`, `glossary`, `cheat-*` | none | Process and roles; re-read when workflow changes |
 | `developers` | none | `config/kb.php`, `routes/api.php`, `docs/*.md` |
 

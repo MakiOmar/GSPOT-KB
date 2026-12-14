@@ -4,10 +4,12 @@ namespace App\Filament\Admin\Resources;
 
 use App\Filament\Admin\Resources\UserResource\Pages;
 use App\Models\User;
+use Filament\Actions\Action;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\EditAction;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
+use Filament\Notifications\Notification;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
@@ -65,6 +67,22 @@ class UserResource extends Resource
         return true;
     }
 
+    public static function getNavigationBadge(): ?string
+    {
+        if (! static::canViewAny()) {
+            return null;
+        }
+
+        $count = User::query()->pendingApproval()->count();
+
+        return $count > 0 ? (string) $count : null;
+    }
+
+    public static function getNavigationBadgeColor(): string|array|null
+    {
+        return 'warning';
+    }
+
     public static function form(Schema $schema): Schema
     {
         return $schema->components([
@@ -99,6 +117,13 @@ class UserResource extends Resource
                 ->required()
                 ->preload()
                 ->native(false),
+            Select::make('approval_status')
+                ->label('حالة التسجيل')
+                ->options(User::approvalStatusLabels())
+                ->required()
+                ->native(false)
+                ->default(User::APPROVAL_APPROVED)
+                ->helperText('طلبات التسجيل الذاتي تبدأ بحالة «بانتظار الموافقة» حتى يقبلها المسؤول.'),
         ]);
     }
 
@@ -119,14 +144,27 @@ class UserResource extends Resource
                     ->badge()
                     ->formatStateUsing(
                         fn (?string $state): string => User::roleLabels()[$state] ?? (string) $state
-                    ),
+                    )
+                    ->placeholder('—'),
+                TextColumn::make('approval_status')
+                    ->label('الحالة')
+                    ->badge()
+                    ->formatStateUsing(
+                        fn (?string $state): string => User::approvalStatusLabels()[$state] ?? (string) $state
+                    )
+                    ->color(fn (?string $state): string => match ($state) {
+                        User::APPROVAL_PENDING => 'warning',
+                        User::APPROVAL_APPROVED => 'success',
+                        User::APPROVAL_REJECTED => 'danger',
+                        default => 'gray',
+                    }),
                 TextColumn::make('created_at')
                     ->label('أُنشئ')
                     ->dateTime('Y-m-d')
                     ->sortable()
                     ->toggleable(isToggledHiddenByDefault: true),
             ])
-            ->defaultSort('name')
+            ->defaultSort('created_at', 'desc')
             ->filters([
                 SelectFilter::make('roles')
                     ->label('الدور')
@@ -135,8 +173,47 @@ class UserResource extends Resource
                         fn (Model $record): string => User::roleLabels()[$record->getAttribute('name')] ?? (string) $record->getAttribute('name')
                     )
                     ->preload(),
+                SelectFilter::make('approval_status')
+                    ->label('الحالة')
+                    ->options(User::approvalStatusLabels()),
             ])
             ->recordActions([
+                Action::make('approve')
+                    ->label('قبول')
+                    ->icon(Heroicon::OutlinedCheckCircle)
+                    ->color('success')
+                    ->requiresConfirmation()
+                    ->modalHeading('قبول طلب التسجيل')
+                    ->modalDescription('سيُمنح دور موظف ويستطيع الدخول إلى قاعدة المعرفة.')
+                    ->visible(fn (User $record): bool => $record->isPendingApproval() || $record->isRejected())
+                    ->action(function (User $record): void {
+                        /** @var User $actor */
+                        $actor = auth()->user();
+                        $record->approve($actor);
+
+                        Notification::make()
+                            ->title('تم قبول المستخدم')
+                            ->success()
+                            ->send();
+                    }),
+                Action::make('reject')
+                    ->label('رفض')
+                    ->icon(Heroicon::OutlinedXCircle)
+                    ->color('danger')
+                    ->requiresConfirmation()
+                    ->modalHeading('رفض طلب التسجيل')
+                    ->modalDescription('لن يستطيع هذا الحساب الدخول حتى يُقبل لاحقاً.')
+                    ->visible(fn (User $record): bool => $record->isPendingApproval())
+                    ->action(function (User $record): void {
+                        /** @var User $actor */
+                        $actor = auth()->user();
+                        $record->reject($actor);
+
+                        Notification::make()
+                            ->title('تم رفض الطلب')
+                            ->success()
+                            ->send();
+                    }),
                 EditAction::make(),
                 DeleteAction::make(),
             ]);

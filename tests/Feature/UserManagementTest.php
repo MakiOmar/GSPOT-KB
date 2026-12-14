@@ -63,6 +63,7 @@ class UserManagementTest extends TestCase
                 'email' => 'new.agent@gamesspot.local',
                 'password' => 'password',
                 'roles' => [$agentRole->id],
+                'approval_status' => User::APPROVAL_APPROVED,
             ])
             ->call('create')
             ->assertHasNoFormErrors();
@@ -71,6 +72,7 @@ class UserManagementTest extends TestCase
 
         $this->assertTrue(Hash::check('password', $created->password));
         $this->assertTrue($created->hasRole('agent'));
+        $this->assertTrue($created->isApproved());
         $this->assertTrue($created->canAccessPanel(Filament::getPanel('agent')));
         $this->assertFalse($created->canAccessPanel(Filament::getPanel('admin')));
     }
@@ -88,6 +90,7 @@ class UserManagementTest extends TestCase
                 'email' => 'new.admin@gamesspot.local',
                 'password' => 'password',
                 'roles' => [$adminRole->id],
+                'approval_status' => User::APPROVAL_APPROVED,
             ])
             ->call('create')
             ->assertHasNoFormErrors();
@@ -116,6 +119,7 @@ class UserManagementTest extends TestCase
                 'email' => $agent->email,
                 'password' => 'new-secret-pass',
                 'roles' => [$managerRole->id],
+                'approval_status' => User::APPROVAL_APPROVED,
             ])
             ->call('save')
             ->assertHasNoFormErrors();

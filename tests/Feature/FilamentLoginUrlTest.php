@@ -38,4 +38,11 @@ class FilamentLoginUrlTest extends TestCase
             ->assertDontSee('manager@gamesspot.local')
             ->assertSee('دخول الإدارة', false);
     }
+
+    public function test_agent_login_links_to_registration(): void
+    {
+        $this->get('/agent/login')
+            ->assertOk()
+            ->assertSee('/agent/register', false);
+    }
 }

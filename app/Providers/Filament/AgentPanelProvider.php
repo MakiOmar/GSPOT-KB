@@ -4,6 +4,7 @@ namespace App\Providers\Filament;
 
 use App\Filament\Agent\Pages\AgentHub;
 use App\Filament\Auth\Login;
+use App\Filament\Auth\Register;
 use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
@@ -30,6 +31,7 @@ class AgentPanelProvider extends PanelProvider
             ->path('agent')
             ->viteTheme('resources/css/filament/theme.css')
             ->login(Login::class)
+            ->registration(Register::class)
             ->brandName('مركز دعم Games Spot')
             ->colors([
                 'primary' => Color::Emerald,

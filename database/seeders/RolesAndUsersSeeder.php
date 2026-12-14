@@ -44,6 +44,8 @@ class RolesAndUsersSeeder extends Seeder
                 [
                     'name' => $row['name'],
                     'password' => Hash::make('password'),
+                    'approval_status' => User::APPROVAL_APPROVED,
+                    'approved_at' => now(),
                 ]
             );
             $user->syncRoles([$row['role']]);

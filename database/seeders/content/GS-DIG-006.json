@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Accounts",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "digital_accounts"
     },
     "approved_reply": "مفيش أي مشكلة يا فندم، حضرتك تقدر تركب الأكونت تاني على جهازك.\n\nكل اللي عليك تعمله إنك تختار Add User وبعدها Get Started، وتبعتلنا الكود الموجود تحت الـ QR Code، والتيم المختص هيساعد حضرتك في إعادة تركيب الأكونت.",
     "status": "published",

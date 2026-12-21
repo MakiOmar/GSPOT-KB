@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Accounts",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "digital_accounts"
     },
     "approved_reply": "لو حضرتك غيرت جهازك من PS4 لـ PS5، تقدر تنقل الألعاب اللي اشتريتها Secondary عادي.\n\nأما الألعاب الـ Primary، فمينفعش تتنقل من PS4 لـ PS5، لأن كل جهاز ليه تفعيل Primary مستقل وبيتباع بشكل منفصل.",
     "status": "published",

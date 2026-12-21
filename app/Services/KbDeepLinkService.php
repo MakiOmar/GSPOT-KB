@@ -3,6 +3,7 @@
 namespace App\Services;
 
 use App\Models\KbArticle;
+use App\Support\EscalationCategory;
 
 class KbDeepLinkService
 {
@@ -17,6 +18,7 @@ class KbDeepLinkService
             'source' => 'kb',
             'article_code' => $article?->code,
             'dept' => $article?->responsible_dept,
+            'category' => $article ? $this->categoryFor($article) : null,
             ...$extra,
         ]);
 
@@ -36,5 +38,17 @@ class KbDeepLinkService
         ]);
 
         return $base.'?'.http_build_query($params);
+    }
+
+    public function categoryFor(KbArticle $article): string
+    {
+        $stored = $article->escalation['category'] ?? null;
+        if (EscalationCategory::isValid(is_string($stored) ? $stored : null)) {
+            return $stored;
+        }
+
+        $article->loadMissing('category');
+
+        return EscalationCategory::forArticleSlug($article->category?->slug);
     }
 }

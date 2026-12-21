@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Accounts",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "digital_accounts"
     },
     "approved_reply": "للأسف يا فندم، طالما الأكونت لسه متفعل على الجهاز القديم، مش هنقدر ننقله على الجهاز الجديد.\n\nعشان كده لازم يتم عمل Deactivate للأكونتات قبل بيع الجهاز، ومينفعش نحول الأكونت من Primary إلى Secondary كحل بديل.",
     "status": "published",

@@ -51,7 +51,7 @@ An Arabic RTL guide with screenshots is served at `/guide` (route `guide.show`).
 
 | Key | Purpose |
 |-----|---------|
-| `POS_BASE_URL` | Base URL for CRM escalate deep links |
+| `POS_BASE_URL` | Base URL for CRM escalate deep links. The link sends `source=kb`, `article_code`, `dept`, and `category` (`accounting`, `digital_accounts`, `physical_products`, `administration_contact`, `general`). Missing or unknown categories are sent as `general`. |
 | `ACCOUNTS_BASE_URL` | Base URL for Accounts deep links |
 | `KB_MACHINE_API_TOKEN` | Bearer token for machine API (`/api/v1/*`) |
 | `KB_AI_ENABLED` | Toggle OpenAI assistant (`true`/`false`) |

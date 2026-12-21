@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "قيمة المقدم بتختلف حسب نوع الجهاز وسعره، وهنحدد مع حضرتك المبلغ المطلوب لتأكيد الأوردر والشحن.",
     "status": "published",

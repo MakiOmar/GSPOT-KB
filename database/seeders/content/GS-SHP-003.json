@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "تكلفة الشحن عندنا 300 جنيه لأي مكان في مصر، والأوردر بيوصل لحضرتك خلال 3 لـ4 أيام بحد أقصى.",
     "status": "published",

@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Accounts",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "digital_accounts"
     },
     "approved_reply": "بنعتذر لحضرتك عن المشكلة اللي حصلت، هنرفع تفاصيلها للإدارة، وهيتم التواصل مع حضرتك مرة تانية بالحل المناسب.",
     "status": "published",

@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "general"
     },
     "approved_reply": "خدمة عملاء Games Spot متاحة 24 ساعة طوال أيام الأسبوع، سواء عن طريق الكول سنتر أو السوشيال ميديا، وتقدر تتواصل معانا في أي وقت.",
     "status": "published",

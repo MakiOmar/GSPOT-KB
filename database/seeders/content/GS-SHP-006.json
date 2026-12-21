@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "بعد دفع المقدم وتأكيد الأوردر، حضرتك تقدر تدفع باقي قيمة الجهاز كاش عند الاستلام.",
     "status": "published",

@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "general"
     },
     "approved_reply": "كل فروع Games Spot شغالة يوميًا من الساعة 11 صباحًا لحد 11 مساءً، ما عدا يوم الجمعة بنفتح بعد صلاة الجمعة لحد الساعة 11 مساءً.",
     "status": "pending_approval",

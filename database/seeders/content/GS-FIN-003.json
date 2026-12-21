@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "general"
     },
     "approved_reply": "أكيد يا فندم، هنسجل طلب استرداد المقدم ونرفعه للمسؤول المختص، وهنرجع لحضرتك بمجرد الانتهاء من الإجراءات.",
     "status": "published",

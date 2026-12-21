@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "متوفر عندنا صيانة أجهزة PS4 وPS5 والدراعات، سواء أعطال هاردوير أو سوفت وير، بالإضافة لخدمات التنظيف الداخلي وتغيير الأنالوج وتركيب Hall Effect، والكشف على الجهاز مجاني بالكامل.",
     "status": "published",

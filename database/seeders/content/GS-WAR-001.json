@@ -14,7 +14,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "حضرتك لما بتستبدل الجهاز عندنا، الضمان بيبدأ من جديد من تاريخ استلام الجهاز البديل.",
     "status": "pending_approval",

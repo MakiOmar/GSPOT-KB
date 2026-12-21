@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "طالما حضرتك سلمت الجهاز للصيانة قبل انتهاء الضمان، بنعتمد تاريخ استلام الجهاز عندنا، وهنكمل التعامل مع المشكلة طبقًا لشروط الضمان.",
     "status": "published",

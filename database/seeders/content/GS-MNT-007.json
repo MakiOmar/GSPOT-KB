@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "الصيانة متوفرة في جميع فروع Games Spot، حضرتك تقدر تسلم الجهاز في أقرب فرع ليك وتستلمه من نفس الفرع بعد انتهاء الصيانة، والكشف مجاني بالكامل.",
     "status": "published",

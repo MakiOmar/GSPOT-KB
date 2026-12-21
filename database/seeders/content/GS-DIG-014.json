@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Accounts",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "digital_accounts"
     },
     "approved_reply": "حضرتك متقلقش، بعد مراجعة الأكونت والتأكد إنه داخل فترة الضمان، هيتم استبداله لحضرتك بدون أي تكلفة إضافية.",
     "status": "pending_approval",

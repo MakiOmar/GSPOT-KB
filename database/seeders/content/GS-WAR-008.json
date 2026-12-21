@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "بعد تغيير قطعة الغيار، ضمان حضرتك بيكمل بشكل طبيعي لحد تاريخ انتهاء ضمان الجهاز الأصلي.",
     "status": "published",

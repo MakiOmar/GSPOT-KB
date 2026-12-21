@@ -14,7 +14,8 @@
                     $isAccounts = $article->responsible_dept === 'Accounts'
                         || str_contains(mb_strtolower((string) $article->responsible_dept), 'account');
                     $hasEscalation = filled($article->escalation['when'] ?? null)
-                        || filled($article->escalation['instructions'] ?? null);
+                        || filled($article->escalation['instructions'] ?? null)
+                        || filled($article->escalation['category'] ?? null);
                 @endphp
 
                 {{-- Meta --}}
@@ -139,6 +140,7 @@
                         <summary class="cursor-pointer select-none font-semibold text-gray-950 dark:text-white">تعليمات التصعيد</summary>
                         <dl class="mt-3 space-y-2 text-sm">
                             <div><dt class="inline font-medium">متى: </dt><dd class="inline">{{ $article->escalation['when'] ?? '—' }}</dd></div>
+                            <div><dt class="inline font-medium">فئة التصعيد: </dt><dd class="inline">{{ \App\Support\EscalationCategory::label($article->escalation['category'] ?? null) }}</dd></div>
                             <div><dt class="inline font-medium">القسم: </dt><dd class="inline">{{ $article->escalation['department'] ?? $article->responsible_dept ?? '—' }}</dd></div>
                             @if (filled($article->escalation['instructions'] ?? null))
                                 <div class="whitespace-pre-line">{{ $article->escalation['instructions'] }}</div>

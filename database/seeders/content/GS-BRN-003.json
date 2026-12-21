@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "general"
     },
     "approved_reply": "كل فروع Games Spot بتقدم نفس الخدمات، سواء البيع أو الشراء أو الاستبدال أو الصيانة أو الألعاب الرقمية أو التقسيط، وتقدر تتوجه لأي فرع يناسبك.",
     "status": "published",

@@ -139,6 +139,11 @@ class KbArticleResource extends Resource
                         ->statePath('escalation')
                         ->schema([
                             Textarea::make('when')->label('متى يتم التصعيد')->rows(3)->columnSpanFull(),
+                            Select::make('category')
+                                ->label('فئة التصعيد')
+                                ->options(\App\Support\EscalationCategory::labels())
+                                ->required()
+                                ->native(false),
                             TextInput::make('department')->label('القسم')->maxLength(100),
                             Textarea::make('instructions')->label('تعليمات التصعيد')->rows(4)->columnSpanFull(),
                         ])

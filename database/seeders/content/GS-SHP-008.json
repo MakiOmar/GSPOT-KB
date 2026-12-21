@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "في حالة إلغاء الأوردر بعد الشحن أو رفض الاستلام، بيتم خصم تكلفة الشحن فقط من المقدم، وبنرجع لحضرتك باقي المبلغ.",
     "status": "published",

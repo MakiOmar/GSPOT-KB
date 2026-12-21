@@ -22,7 +22,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Accounts",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "digital_accounts"
     },
     "approved_reply": "حضرتك محتاج توفر مساحة كافية على الجهاز عشان تقدر تحمل اللعبة، وبعد ما توفر المساحة المطلوبة تقدر تبدأ التحميل مرة تانية.",
     "status": "published",

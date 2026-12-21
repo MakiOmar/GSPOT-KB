@@ -7,6 +7,7 @@ use App\Models\KbCategory;
 use App\Models\KbDecisionTree;
 use App\Models\KbReplyTemplate;
 use App\Models\KbSynonym;
+use App\Support\EscalationCategory;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\File;
 
@@ -52,6 +53,11 @@ class KbContentSeeder extends Seeder
             }
 
             $status = $data['status'] ?? 'draft';
+            $escalation = is_array($data['escalation'] ?? null) ? $data['escalation'] : [];
+            if (! EscalationCategory::isValid(isset($escalation['category']) && is_string($escalation['category']) ? $escalation['category'] : null)) {
+                $escalation['category'] = EscalationCategory::forArticleSlug($data['category_slug'] ?? null);
+            }
+
             $article = KbArticle::query()->updateOrCreate(
                 ['code' => $data['code']],
                 [
@@ -61,7 +67,7 @@ class KbContentSeeder extends Seeder
                     'description' => $data['description'] ?? null,
                     'symptoms' => $data['symptoms'] ?? null,
                     'steps' => $data['steps'] ?? [],
-                    'escalation' => $data['escalation'] ?? null,
+                    'escalation' => $escalation === [] ? null : $escalation,
                     'approved_reply' => $data['approved_reply'] ?? null,
                     'internal_notes' => $data['internal_notes'] ?? null,
                     'responsible_dept' => $data['responsible_dept'] ?? null,

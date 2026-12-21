@@ -18,7 +18,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Accounts",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "digital_accounts"
     },
     "approved_reply": "ممكن رقم التليفون اللي حضرتك سجلت بيه وقت شراء اللعبة؟ وهل اللعبة Primary ولا Secondary؟\n\nهنراجع بيانات الأكونت على السيستم ونمشي مع حضرتك خطوة بخطوة لحل المشكلة.",
     "status": "published",

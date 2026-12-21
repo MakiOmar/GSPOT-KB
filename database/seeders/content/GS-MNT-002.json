@@ -14,7 +14,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "لو العطل معروف وبسيط، الصيانة ممكن تخلص خلال يومين تقريبًا، والتيم الفني هيأكد لحضرتك المدة بعد الفحص.",
     "status": "published",

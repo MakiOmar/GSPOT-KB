@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Accounts",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "digital_accounts"
     },
     "approved_reply": "حضرتك اللعبة دي بتحتاج اشتراك PlayStation Plus عشان تقدر تلعب أونلاين، وتقدر تشترك من خلال Games Spot عادي.",
     "status": "published",

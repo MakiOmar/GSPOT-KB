@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "نسبة الخصم بتتحدد حسب حالة الجهاز وطبيعة المشكلة، وبعد الكشف التيم المختص هيبلغ حضرتك بالتكلفة بعد الخصم.",
     "status": "published",

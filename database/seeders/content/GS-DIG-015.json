@@ -18,7 +18,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Accounts",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "digital_accounts"
     },
     "approved_reply": "ممكن تكون المشكلة بسبب عدم تحديث تراخيص الألعاب، هنعمل Restore Licenses مع حضرتك ونتأكد من ظهور اللعبة. ولو اتضح إن الأكونت مش موجود عليه اللعبة المطلوبة، هيتم استبداله لحضرتك.",
     "status": "published",

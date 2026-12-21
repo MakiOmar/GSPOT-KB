@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "عشان نأكد الأوردر ونبدأ إجراءات الشحن، لازم حضرتك تدفع مبلغ مقدم من قيمة الجهاز.",
     "status": "published",

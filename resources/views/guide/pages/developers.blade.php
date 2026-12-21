@@ -27,7 +27,7 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <tr><td class="border border-gray-300 p-2"><code>POS_BASE_URL</code></td><td class="border border-gray-300 p-2">رابط نظام CRM لزر «تصعيد CRM». إن كان فارغاً لا يظهر الزر.</td></tr>
+                    <tr><td class="border border-gray-300 p-2"><code>POS_BASE_URL</code></td><td class="border border-gray-300 p-2">رابط نظام CRM لزر «تصعيد CRM». إن كان فارغاً لا يظهر الزر. الرابط يرسل المصدر وكود المقال والقسم وفئة التصعيد.</td></tr>
                     <tr><td class="border border-gray-300 p-2"><code>ACCOUNTS_BASE_URL</code></td><td class="border border-gray-300 p-2">رابط قسم الحسابات لزر «فتح الحسابات».</td></tr>
                     <tr><td class="border border-gray-300 p-2"><code>KB_MACHINE_API_TOKEN</code></td><td class="border border-gray-300 p-2">رمز الوصول لواجهة الـ API.</td></tr>
                     <tr><td class="border border-gray-300 p-2"><code>KB_AI_ENABLED</code></td><td class="border border-gray-300 p-2">تفعيل المساعد الذكي.</td></tr>

@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Accounts",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "digital_accounts"
     },
     "approved_reply": "تم تسجيل المشكلة وتحويلها للقسم المختص، وهيتم حلها لحضرتك خلال 24 إلى 48 ساعة. بنشكرك على صبرك وثقتك في Games Spot.",
     "status": "published",

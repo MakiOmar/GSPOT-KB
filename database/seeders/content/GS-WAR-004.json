@@ -9,7 +9,8 @@
     "escalation": {
         "when": "إذا لم تُحل بالخطوات المعتمدة",
         "department": "Team Leader",
-        "instructions": "صعّد مع بيانات التذكرة المطلوبة."
+        "instructions": "صعّد مع بيانات التذكرة المطلوبة.",
+        "category": "physical_products"
     },
     "approved_reply": "ضمان الجهاز عندنا قابل للنقل، يعني لو اشتريت جهاز من شخص كان شاريه من Games Spot، تقدر تستفيد بالمدة المتبقية من الضمان بشكل طبيعي.",
     "status": "published",

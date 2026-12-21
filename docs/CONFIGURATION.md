@@ -51,7 +51,9 @@ An Arabic RTL guide with screenshots is served at `/guide` (route `guide.show`).
 
 | Key | Purpose |
 |-----|---------|
-| `POS_BASE_URL` | Base URL for CRM escalate deep links. The link sends `source=kb`, `article_code`, `dept`, and `category` (`accounting`, `digital_accounts`, `physical_products`, `administration_contact`, `general`). Missing or unknown categories are sent as `general`. |
+| `POS_BASE_URL` | Public POS URL used for the ticket link after a KB escalation is created |
+| `POS_API_BASE` | Server-side POS URL for `/api/kb/v1/*`. VPS Docker: `http://pos:8080`. Local WAMP on this PC: `http://localhost:8080/posgamesspoteg/public` |
+| `POS_API_CALLER_SECRET` | Same value as POS `KB_API_CALLER_SECRET`. Sent as `X-KB-Caller`. Empty hides «تصعيد CRM» |
 | `ACCOUNTS_BASE_URL` | Base URL for Accounts deep links |
 | `KB_MACHINE_API_TOKEN` | Bearer token for machine API (`/api/v1/*`) |
 | `KB_AI_ENABLED` | Toggle OpenAI assistant (`true`/`false`) |
@@ -114,4 +116,5 @@ The command copies the originals to `storage/app/kb-content-backup-<timestamp>/`
 - Search logs filter «بدون نتائج فقط»; team leaders can open التقارير.
 - Agent hub shows **يجب قراءته** training articles.
 - Digital escalate views show Accounts ticket checklist.
+- Agents link POS once (username, password, Google Authenticator). KB stores the POS token encrypted until `pos_token_expires_at`. «تصعيد CRM» opens a modal and creates the ticket through POS.
 - Publishing an article sends a database notification to admin/manager/team_leader.

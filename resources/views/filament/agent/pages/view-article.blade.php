@@ -170,10 +170,8 @@
 
                     <span class="flex-1"></span>
 
-                    @if ($this->crmEscalateUrl())
-                        <x-filament::button tag="a" :href="$this->crmEscalateUrl()" target="_blank" icon="heroicon-o-arrow-top-right-on-square">
-                            تصعيد CRM
-                        </x-filament::button>
+                    @if ($this->canShowCrmEscalate())
+                        {{ $this->escalateCrmAction }}
                     @endif
                     @if ($this->accountsUrl())
                         <x-filament::button tag="a" :href="$this->accountsUrl()" target="_blank" color="gray" icon="heroicon-o-link">

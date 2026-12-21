@@ -48,8 +48,11 @@ Same payload for one published customer-safe article, or `404`.
 
 In `SupportToolRunner`, add tool `search_kb` that HTTP GETs this API and injects results into the model context. Do **not** enable until call-center content is reviewed.
 
+## POS escalations from the agent panel
+
+Logged-in agents link a POS staff account. KB then creates CRM escalations through POS `/api/kb/v1/escalations`. That path is separate from this customer-safe SupportChat API.
+
 ## Not in scope yet
 
 - Vector / RAG embeddings
-- Writing escalations back into POS from KB
 - Public website KB pages

@@ -16,7 +16,7 @@ use Illuminate\Notifications\Notifiable;
 use Spatie\Permission\Traits\HasRoles;
 
 #[Fillable(['name', 'email', 'password', 'approval_status', 'approved_at', 'approved_by'])]
-#[Hidden(['password', 'remember_token'])]
+#[Hidden(['password', 'remember_token', 'pos_token'])]
 class User extends Authenticatable implements FilamentUser
 {
     /** @use HasFactory<UserFactory> */
@@ -34,7 +34,26 @@ class User extends Authenticatable implements FilamentUser
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
             'approved_at' => 'datetime',
+            'pos_token' => 'encrypted',
+            'pos_token_expires_at' => 'datetime',
         ];
+    }
+
+    public function hasValidPosToken(): bool
+    {
+        return filled($this->pos_token)
+            && $this->pos_token_expires_at !== null
+            && $this->pos_token_expires_at->isFuture();
+    }
+
+    public function clearPosLink(): void
+    {
+        $this->forceFill([
+            'pos_user_id' => null,
+            'pos_username' => null,
+            'pos_token' => null,
+            'pos_token_expires_at' => null,
+        ])->save();
     }
 
     public function canAccessPanel(Panel $panel): bool

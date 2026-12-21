@@ -2,6 +2,7 @@
 
 namespace App\Filament\Agent\Pages;
 
+use App\Filament\Agent\Concerns\LinksPosAccount;
 use App\Models\KbArticle;
 use App\Models\KbCategory;
 use App\Models\KbFavorite;
@@ -15,6 +16,8 @@ use Illuminate\Support\Facades\Auth;
 
 class AgentHub extends Page
 {
+    use LinksPosAccount;
+
     protected static string|\BackedEnum|null $navigationIcon = Heroicon::OutlinedHome;
 
     protected static ?string $navigationLabel = 'الرئيسية';
@@ -65,6 +68,13 @@ class AgentHub extends Page
     {
         $this->results = $search->search($this->query, publishedOnly: true, customerSafeOnly: false);
         $this->resultToken++;
+    }
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            $this->linkPosAction(),
+        ];
     }
 
     public function getTitle(): string|Htmlable

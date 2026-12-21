@@ -3,6 +3,9 @@
 namespace App\Providers;
 
 use App\Http\Middleware\SameOriginUrls;
+use App\Models\User;
+use App\Services\PosEscalationClient;
+use Illuminate\Auth\Events\Logout;
 use Illuminate\Foundation\Http\Events\RequestHandled;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\URL;
@@ -62,6 +65,13 @@ class AppServiceProvider extends ServiceProvider
         Event::listen(RequestHandled::class, function (RequestHandled $handled): void {
             if ($handled->response instanceof \Symfony\Component\HttpFoundation\Response) {
                 app(SameOriginUrls::class)->rewriteResponse($handled->request, $handled->response);
+            }
+        });
+
+        Event::listen(Logout::class, function (Logout $event): void {
+            $user = $event->user;
+            if ($user instanceof User) {
+                app(PosEscalationClient::class)->revokeAndClear($user);
             }
         });
     }

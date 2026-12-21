@@ -4,7 +4,7 @@
     <x-guide.block heading="الهدف" tone="goal">
         <p>هذه الصفحة للمطورين والمسؤول التقني فقط: تشغيل النظام محلياً، المتغيرات المطلوبة، وواجهة الـ API التي يمكن لنظام آخر (مثل شات دعم المتجر) استدعاءها.</p>
         <x-guide.note type="warn">
-            <p>لا تكتب مفاتيح حقيقية (<code>OPENAI_API_KEY</code> أو <code>KB_MACHINE_API_TOKEN</code>) في هذا الدليل أو في الكود أو في أي commit. مكانها ملف <code>.env</code> على كل بيئة فقط.</p>
+            <p>لا تكتب مفاتيح حقيقية (<code>OPENAI_API_KEY</code> أو <code>KB_MACHINE_API_TOKEN</code> أو <code>POS_API_CALLER_SECRET</code>) في هذا الدليل أو في الكود أو في أي commit. مكانها ملف <code>.env</code> على كل بيئة فقط.</p>
         </x-guide.note>
     </x-guide.block>
 
@@ -27,7 +27,9 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <tr><td class="border border-gray-300 p-2"><code>POS_BASE_URL</code></td><td class="border border-gray-300 p-2">رابط نظام CRM لزر «تصعيد CRM». إن كان فارغاً لا يظهر الزر. الرابط يرسل المصدر وكود المقال والقسم وفئة التصعيد.</td></tr>
+                    <tr><td class="border border-gray-300 p-2"><code>POS_BASE_URL</code></td><td class="border border-gray-300 p-2">رابط POS العام لفتح التذكرة بعد إنشائها.</td></tr>
+                    <tr><td class="border border-gray-300 p-2"><code>POS_API_BASE</code></td><td class="border border-gray-300 p-2">رابط POS من الخادم لواجهة التصعيد. على الشبكة الداخلية: <code>http://pos:8080</code>.</td></tr>
+                    <tr><td class="border border-gray-300 p-2"><code>POS_API_CALLER_SECRET</code></td><td class="border border-gray-300 p-2">نفس سر POS <code>KB_API_CALLER_SECRET</code>. إن كان فارغاً لا يظهر زر «تصعيد CRM».</td></tr>
                     <tr><td class="border border-gray-300 p-2"><code>ACCOUNTS_BASE_URL</code></td><td class="border border-gray-300 p-2">رابط قسم الحسابات لزر «فتح الحسابات».</td></tr>
                     <tr><td class="border border-gray-300 p-2"><code>KB_MACHINE_API_TOKEN</code></td><td class="border border-gray-300 p-2">رمز الوصول لواجهة الـ API.</td></tr>
                     <tr><td class="border border-gray-300 p-2"><code>KB_AI_ENABLED</code></td><td class="border border-gray-300 p-2">تفعيل المساعد الذكي.</td></tr>

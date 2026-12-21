@@ -2,6 +2,8 @@
 
 return [
     'pos_base_url' => rtrim((string) env('POS_BASE_URL', ''), '/'),
+    'pos_api_base' => rtrim((string) env('POS_API_BASE', ''), '/'),
+    'pos_api_caller_secret' => (string) env('POS_API_CALLER_SECRET', ''),
     'accounts_base_url' => rtrim((string) env('ACCOUNTS_BASE_URL', ''), '/'),
     'machine_api_token' => (string) env('KB_MACHINE_API_TOKEN', ''),
 

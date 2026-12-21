@@ -35,7 +35,7 @@ Screenshots use `<x-guide.shot file="…" alt="…" caption="…" :marks="[[n, x
 | `agent-search` | `agent-search` | `app/Services/KbSearchService.php` |
 | `agent-category` | `agent-category` | `BrowseCategory.php` and its view |
 | `agent-article` | `agent-article-top`, `-copy`, `-bottom` | `ViewArticle.php` and its view |
-| `agent-escalation` | `agent-escalation` | `ViewArticle` view, `KbDeepLinkService` |
+| `agent-escalation` | `agent-escalation` | `ViewArticle` view, POS link, escalate modal |
 | `agent-decision-tree` | `agent-tree-question`, `agent-tree-result` | `ViewArticle.php` (tree nodes; starts at the first step) |
 | `agent-feedback` | `agent-favorites` | `ViewArticle::submitFeedback`, `toggleFavorite`, `app/Filament/Agent/Pages/Favorites.php` and its view |
 | `agent-ai` | `agent-ai` | `AiAssistant.php` and its view |

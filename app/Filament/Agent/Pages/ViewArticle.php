@@ -17,6 +17,7 @@ use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Notifications\Notification;
 use Filament\Pages\Page;
+use Filament\Schemas\Components\Utilities\Set;
 use Filament\Support\Icons\Heroicon;
 use Illuminate\Contracts\Support\Htmlable;
 use Illuminate\Database\Eloquent\Collection;
@@ -353,7 +354,8 @@ class ViewArticle extends Page
             TextInput::make('department')->label('القسم')->default($this->article?->responsible_dept)->disabled()->dehydrated(),
             TextInput::make('category_label')->label('فئة التصعيد')->default(EscalationCategory::label($category))->disabled(),
             Select::make('contact_id')
-                ->label($partyLabel)
+                ->label('الهاتف')
+                ->placeholder('ابحث برقم الهاتف')
                 ->searchable()
                 ->required()
                 ->live()
@@ -364,7 +366,7 @@ class ViewArticle extends Page
                     }
 
                     try {
-                        $rows = app(PosEscalationClient::class)->searchContacts($user, $search, $category);
+                        $rows = app(PosEscalationClient::class)->searchContactsByPhone($user, $search, $category);
                     } catch (\RuntimeException $e) {
                         Notification::make()->title($e->getMessage())->danger()->send();
 
@@ -385,20 +387,18 @@ class ViewArticle extends Page
                     }
 
                     try {
-                        $rows = app(PosEscalationClient::class)->searchContacts($user, (string) $value, $category);
+                        $row = app(PosEscalationClient::class)->findContact($user, (int) $value, $category);
                     } catch (\RuntimeException) {
                         return (string) $value;
                     }
 
-                    foreach ($rows as $row) {
-                        if ((int) $row['id'] === (int) $value) {
-                            return (string) $row['label'];
-                        }
-                    }
-
-                    return (string) $value;
+                    return $row['label'] ?? (string) $value;
+                })
+                ->afterStateUpdated(function ($state, Set $set) use ($category, $isAccounts): void {
+                    $this->fillFieldsFromContact($set, $state, $category, $isAccounts);
                 }),
-            TextInput::make('phone')->label('الهاتف')->required()->maxLength(50),
+            TextInput::make('party_name')->label($partyLabel)->disabled()->dehydrated(false),
+            TextInput::make('phone')->label('رقم الهاتف')->required()->maxLength(50),
             Select::make('location_id')
                 ->label('الفرع')
                 ->options($this->posLocationOptions)
@@ -460,6 +460,45 @@ class ViewArticle extends Page
         }
 
         return $fields;
+    }
+
+    protected function fillFieldsFromContact(Set $set, mixed $contactId, string $category, bool $isAccounts): void
+    {
+        $set('transaction_id', null);
+
+        $user = $this->currentAgent();
+        if ($user === null || blank($contactId)) {
+            $set('party_name', null);
+            $set('phone', null);
+            if ($isAccounts) {
+                $set('customer_name', null);
+            }
+
+            return;
+        }
+
+        try {
+            $row = app(PosEscalationClient::class)->findContact($user, (int) $contactId, $category);
+        } catch (\RuntimeException $e) {
+            Notification::make()->title($e->getMessage())->danger()->send();
+
+            return;
+        }
+
+        if ($row === null) {
+            return;
+        }
+
+        $name = filled($row['party_name'] ?? null)
+            ? (string) $row['party_name']
+            : (filled($row['name'] ?? null) ? (string) $row['name'] : (string) ($row['label'] ?? ''));
+        $set('party_name', $name);
+        if (filled($row['mobile'] ?? null)) {
+            $set('phone', (string) $row['mobile']);
+        }
+        if ($isAccounts) {
+            $set('customer_name', $name);
+        }
     }
 
     protected function loadPosLocations(): void

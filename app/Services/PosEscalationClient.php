@@ -101,21 +101,39 @@ class PosEscalationClient
     }
 
     /**
-     * @return list<array{id: int, name: string, mobile: string, label: string, type: string}>
+     * @return list<array{id: int, name: string, party_name: string, mobile: string, label: string, type: string}>
      */
-    public function searchContacts(User $user, string $query, string $category): array
+    public function searchContactsByPhone(User $user, string $phone, string $category): array
     {
-        $params = [
-            'q' => $query,
+        $response = $this->staffGet($user, '/api/kb/v1/contacts', [
+            'phone' => $phone,
             'category' => $category,
-        ];
-        if (ctype_digit($query)) {
-            $params['id'] = (int) $query;
-        }
-
-        $response = $this->staffGet($user, '/api/kb/v1/contacts', $params);
+        ]);
 
         return array_values($response->json('data') ?? []);
+    }
+
+    /**
+     * @return array{id: int, name: string, party_name: string, mobile: string, label: string, type: string}|null
+     */
+    public function findContact(User $user, int $contactId, string $category): ?array
+    {
+        if ($contactId < 1) {
+            return null;
+        }
+
+        $response = $this->staffGet($user, '/api/kb/v1/contacts', [
+            'id' => $contactId,
+            'category' => $category,
+        ]);
+
+        foreach (array_values($response->json('data') ?? []) as $row) {
+            if ((int) ($row['id'] ?? 0) === $contactId) {
+                return $row;
+            }
+        }
+
+        return null;
     }
 
     /**

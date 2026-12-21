@@ -188,6 +188,64 @@ class KbPosEscalationTest extends TestCase
         });
     }
 
+    public function test_phone_search_requests_mobile_and_loads_the_selected_contact(): void
+    {
+        $this->linkAgent();
+        Http::fake(function ($request) {
+            parse_str((string) parse_url($request->url(), PHP_URL_QUERY), $query);
+
+            if (str_contains($request->url(), '/api/kb/v1/contacts') && isset($query['phone'])) {
+                return Http::response([
+                    'data' => [[
+                        'id' => 10,
+                        'name' => 'عميل',
+                        'mobile' => '01026795795',
+                        'label' => '01026795795 - عميل',
+                        'type' => 'customer',
+                    ]],
+                ], 200);
+            }
+
+            if (str_contains($request->url(), '/api/kb/v1/contacts') && isset($query['id'])) {
+                return Http::response([
+                    'data' => [[
+                        'id' => 10,
+                        'name' => 'عميل',
+                        'mobile' => '01026795795',
+                        'label' => '01026795795 - عميل',
+                        'type' => 'customer',
+                    ]],
+                ], 200);
+            }
+
+            return Http::response([
+                'user_id' => 44,
+                'username' => 'pos-agent',
+                'locations' => [['id' => 1, 'name' => 'Main']],
+                'data' => [],
+            ], 200);
+        });
+
+        $client = app(\App\Services\PosEscalationClient::class);
+
+        $rows = $client->searchContactsByPhone($this->agent->fresh(), '01026795795', EscalationCategory::GENERAL);
+        $this->assertSame(10, $rows[0]['id']);
+        $this->assertSame('01026795795', $rows[0]['mobile']);
+
+        $contact = $client->findContact($this->agent->fresh(), 10, EscalationCategory::GENERAL);
+        $this->assertSame('عميل', $contact['name'] ?? null);
+
+        Http::assertSent(function ($request) {
+            return str_contains($request->url(), '/api/kb/v1/contacts')
+                && str_contains($request->url(), 'phone=01026795795')
+                && ! str_contains($request->url(), 'id=01026795795');
+        });
+        Http::assertSent(function ($request) {
+            return str_contains($request->url(), '/api/kb/v1/contacts')
+                && str_contains($request->url(), 'id=10');
+        });
+    }
+
     public function test_escalate_button_hidden_when_api_unset(): void
     {
         config([

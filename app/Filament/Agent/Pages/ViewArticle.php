@@ -12,6 +12,7 @@ use App\Services\PosEscalationClient;
 use App\Support\EscalationCategory;
 use App\Support\KbDecisionTreeForm;
 use Filament\Actions\Action;
+use Filament\Forms\Components\Hidden;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
@@ -397,8 +398,8 @@ class ViewArticle extends Page
                 ->afterStateUpdated(function ($state, Set $set) use ($category, $isAccounts): void {
                     $this->fillFieldsFromContact($set, $state, $category, $isAccounts);
                 }),
-            TextInput::make('party_name')->label($partyLabel)->disabled()->dehydrated(false),
-            TextInput::make('phone')->label('رقم الهاتف')->required()->maxLength(50),
+            Hidden::make('phone')->required(),
+            ...(! $isAccounts ? [TextInput::make('party_name')->label($partyLabel)->disabled()->dehydrated(false)] : []),
             Select::make('location_id')
                 ->label('الفرع')
                 ->options($this->posLocationOptions)
@@ -468,10 +469,11 @@ class ViewArticle extends Page
 
         $user = $this->currentAgent();
         if ($user === null || blank($contactId)) {
-            $set('party_name', null);
             $set('phone', null);
             if ($isAccounts) {
                 $set('customer_name', null);
+            } else {
+                $set('party_name', null);
             }
 
             return;
@@ -492,12 +494,13 @@ class ViewArticle extends Page
         $name = filled($row['party_name'] ?? null)
             ? (string) $row['party_name']
             : (filled($row['name'] ?? null) ? (string) $row['name'] : (string) ($row['label'] ?? ''));
-        $set('party_name', $name);
-        if (filled($row['mobile'] ?? null)) {
-            $set('phone', (string) $row['mobile']);
-        }
         if ($isAccounts) {
             $set('customer_name', $name);
+        } else {
+            $set('party_name', $name);
+        }
+        if (filled($row['mobile'] ?? null)) {
+            $set('phone', (string) $row['mobile']);
         }
     }
 

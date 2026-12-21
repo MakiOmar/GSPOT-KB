@@ -90,7 +90,10 @@ class KbArticleReviewTest extends TestCase
 
         Livewire::actingAs($admin)
             ->test(EditKbArticle::class, ['record' => $this->article->getRouteKey()])
-            ->fillForm(['title' => 'إلغاء الأوردر (محدّث)'])
+            ->fillForm([
+                'title' => 'إلغاء الأوردر (محدّث)',
+                'escalation' => ['category' => 'physical_products'],
+            ])
             ->call('save')
             ->assertHasNoFormErrors();
 

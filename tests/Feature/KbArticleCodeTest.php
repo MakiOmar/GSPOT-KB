@@ -92,6 +92,7 @@ class KbArticleCodeTest extends TestCase
                 'code' => 'GS-HACK-999',
                 'title' => 'إلغاء الأوردر',
                 'status' => KbArticle::STATUS_DRAFT,
+                'escalation' => ['category' => 'physical_products'],
                 'steps' => [
                     ['title' => 'الخطوة', 'body' => 'اطلب رقم الأوردر.'],
                 ],
@@ -105,6 +106,7 @@ class KbArticleCodeTest extends TestCase
                 'category_id' => $orders->id,
                 'title' => 'تعديل الأوردر',
                 'status' => KbArticle::STATUS_DRAFT,
+                'escalation' => ['category' => 'physical_products'],
                 'steps' => [
                     ['title' => 'الخطوة', 'body' => 'راجع الحالة.'],
                 ],
@@ -118,6 +120,7 @@ class KbArticleCodeTest extends TestCase
                 'category_id' => $shipping->id,
                 'title' => 'تأخير الشحن',
                 'status' => KbArticle::STATUS_DRAFT,
+                'escalation' => ['category' => 'physical_products'],
                 'steps' => [
                     ['title' => 'الخطوة', 'body' => 'تابع مع شركة الشحن.'],
                 ],
@@ -156,6 +159,7 @@ class KbArticleCodeTest extends TestCase
                 'code' => 'GS-ORD-999',
                 'title' => 'إلغاء الأوردر (محدّث)',
                 'category_id' => $orders->id,
+                'escalation' => ['category' => 'physical_products'],
             ])
             ->call('save')
             ->assertHasNoFormErrors();
